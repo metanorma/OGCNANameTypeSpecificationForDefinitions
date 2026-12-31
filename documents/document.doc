@@ -1,7 +1,7 @@
 MIME-Version: 1.0
-Content-Type: multipart/related; boundary="----=_NextPart_03cb5f54.903f.490a"
+Content-Type: multipart/related; boundary="----=_NextPart_590afefa8f6f8001cd"
 
-------=_NextPart_03cb5f54.903f.490a
+------=_NextPart_590afefa8f6f8001cd
 Content-ID: <document.htm>
 Content-Disposition: inline; filename="document.htm"
 Content-Type: text/html; charset="utf-8"
@@ -105,7 +105,7 @@ p.MsoNormal, li.MsoNormal, div.MsoNormal {
   margin-bottom: 12pt;
   mso-pagination: widow-orphan;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -122,7 +122,7 @@ p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph {
   mso-add-space: auto;
   mso-pagination: widow-orphan;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -139,7 +139,7 @@ p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphC
   mso-add-space: auto;
   mso-pagination: widow-orphan;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -156,7 +156,7 @@ p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagrap
   mso-add-space: auto;
   mso-pagination: widow-orphan;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -173,7 +173,7 @@ p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxS
   mso-add-space: auto;
   mso-pagination: widow-orphan;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -185,8 +185,8 @@ p.MsoCommentText, li.MsoCommentText, div.MsoCommentText {
   margin: 0cm;
   margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
-  font-size: 10.0pt;
-  font-family: "EB Garamond",serif;
+  font-size: 10pt;
+  font-family: "EB Garamond", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -199,7 +199,7 @@ p.MsoHeader, li.MsoHeader, div.MsoHeader {
   mso-pagination: widow-orphan;
   tab-stops: center 216pt right 482pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -212,7 +212,7 @@ p.MsoHeaderLandscape, li.MsoHeaderLandscape, div.MsoHeaderLandscape {
   mso-pagination: widow-orphan;
   tab-stops: center 367pt right 734pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -225,7 +225,7 @@ p.MsoFooter, li.MsoFooter, div.MsoFooter {
   mso-pagination: widow-orphan;
   tab-stops: right 482pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -238,7 +238,7 @@ p.MsoFooterLandscape, li.MsoFooterLandscape, div.MsoFooterLandscape {
   mso-pagination: widow-orphan;
   tab-stops: right 734pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -261,7 +261,7 @@ p.MsoBodyText, li.MsoBodyText, div.MsoBodyText {
   margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
   font-size: 12pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-bidi-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
@@ -375,8 +375,8 @@ p.MsoCommentSubject, li.MsoCommentSubject, div.MsoCommentSubject {
   margin: 0cm;
   margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
-  font-size: 10.0pt;
-  font-family: "EB Garamond",serif;
+  font-size: 10pt;
+  font-family: "EB Garamond", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -436,8 +436,8 @@ h1, .h1 {
   tab-stops: 0.7cm;
   font-size: 13pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
   color: #0E1A85;
   mso-font-kerning: 0pt;
   mso-ansi-language: EN-GB;
@@ -472,8 +472,8 @@ h1.Annex {
   tab-stops: 1cm;
   font-size: 12pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
   color: #0E1A85;
   mso-font-kerning: 0pt;
   mso-ansi-language: EN-GB;
@@ -502,8 +502,8 @@ h1.Annex {
   font-size: 12pt;
   font-weight: bold;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
   color: #0E1A85;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
@@ -530,8 +530,8 @@ h2, .h2 {
   tab-stops: 1cm;
   font-size: 12pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
   color: #0E1A85;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
@@ -562,9 +562,9 @@ h3, .h3 {
   mso-hyphenate: none;
   tab-stops: 1.3cm;
   font-size: 11pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   color: #0E1A85;
-  mso-fareast-font-family: "EB Garamond",serif;
+  mso-fareast-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   mso-bidi-font-weight: normal;
@@ -594,9 +594,9 @@ h4, .h4 {
   mso-hyphenate: none;
   tab-stops: 1.6cm;
   font-size: 11pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   color: #0E1A85;
-  mso-fareast-font-family: "EB Garamond",serif;
+  mso-fareast-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   mso-bidi-font-weight: normal;
@@ -626,8 +626,8 @@ h5, .h5 {
   mso-hyphenate: none;
   tab-stops: 1.9cm;
   font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
   color: #0E1A85;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
@@ -658,9 +658,9 @@ h6, .h6 {
   mso-hyphenate: none;
   tab-stops: 2.2cm;
   font-size: 11pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   color: #0E1A85;
-  mso-fareast-font-family: "EB Garamond",serif;
+  mso-fareast-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   mso-bidi-font-weight: normal;
@@ -687,9 +687,9 @@ p.MsoToc1, li.MsoToc1, div.MsoToc1 {
   mso-hyphenate: none;
   tab-stops: 20.15pt 36pt right dotted 487.6pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -713,9 +713,9 @@ p.MsoToc2, li.MsoToc2, div.MsoToc2 {
   mso-hyphenate: none;
   tab-stops: 20.15pt 36pt right dotted 487.6pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -739,9 +739,9 @@ p.MsoToc3, li.MsoToc3, div.MsoToc3 {
   mso-hyphenate: none;
   tab-stops: 20.15pt 36pt right dotted 487.6pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -765,9 +765,9 @@ p.MsoToc4, li.MsoToc4, div.MsoToc4 {
   mso-hyphenate: none;
   tab-stops: 20.15pt 47.9pt right dotted 487.6pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -791,9 +791,9 @@ p.MsoToc5, li.MsoToc5, div.MsoToc5 {
   mso-hyphenate: none;
   tab-stops: 20.15pt 47.9pt right dotted 487.6pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -817,9 +817,9 @@ p.MsoToc6, li.MsoToc6, div.MsoToc6 {
   mso-hyphenate: none;
   tab-stops: 20.15pt 55pt right dotted 487.6pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -843,9 +843,9 @@ p.MsoToc7, li.MsoToc7, div.MsoToc7 {
   mso-hyphenate: none;
   tab-stops: 20.15pt 62.7pt right dotted 487.6pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -869,9 +869,9 @@ p.MsoToc8, li.MsoToc8, div.MsoToc8 {
   mso-hyphenate: none;
   tab-stops: 20.15pt 70.3pt right dotted 487.6pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -895,9 +895,9 @@ p.MsoToc9, li.MsoToc9, div.MsoToc9 {
   mso-hyphenate: none;
   tab-stops: 20.15pt 78pt right dotted 487.6pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -921,10 +921,10 @@ p.MsoFootnoteText, li.MsoFootnoteText, div.MsoFootnoteText {
   line-height: 12pt;
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
-  font-size: 10.0pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-size: 10pt;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -942,9 +942,9 @@ p.MsoBodyText, li.MsoBodyText, div.MsoBodyText {
   line-height: 12pt;
   mso-pagination: widow-orphan;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -956,10 +956,10 @@ span.Heading1Char {
   mso-style-parent: "";
   mso-style-link: "Heading 1";
   mso-ansi-font-size: 13pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-ascii-font-family: Cambria;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-hansi-font-family: "EB Garamond",serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-hansi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -974,10 +974,10 @@ span.Heading2Char {
   mso-style-parent: "";
   mso-style-link: "Heading 2";
   mso-ansi-font-size: 12pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-ascii-font-family: Cambria;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-hansi-font-family: "EB Garamond",serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-hansi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -992,10 +992,10 @@ span.Heading3Char {
   mso-style-parent: "";
   mso-style-link: "Heading 3";
   mso-ansi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-ascii-font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-hansi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-ascii-font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-hansi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1010,10 +1010,10 @@ span.Heading4Char {
   mso-style-parent: "";
   mso-style-link: "Heading 4";
   mso-ansi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-ascii-font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-hansi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-ascii-font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-hansi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1028,10 +1028,10 @@ span.Heading5Char {
   mso-style-parent: "";
   mso-style-link: "Heading 5";
   mso-ansi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-ascii-font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-hansi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-ascii-font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-hansi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1046,10 +1046,10 @@ span.Heading6Char {
   mso-style-parent: "";
   mso-style-link: "Heading 6";
   mso-ansi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-ascii-font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-hansi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-ascii-font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-hansi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1066,11 +1066,11 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   margin-left: 0cm;
   line-height: 10.5pt;
   mso-pagination: widow-orphan;
-  font-size: 10.0pt;
+  font-size: 10pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1101,8 +1101,8 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   text-indent: 0cm;
   mso-ansi-font-size: 14pt;
   mso-bidi-font-size: 14pt;
-  font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1113,7 +1113,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1124,7 +1124,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1135,7 +1135,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1146,7 +1146,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1157,7 +1157,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1169,7 +1169,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
 }
 @list l0:level8 {
   mso-level-reset-level: level2;
@@ -1179,7 +1179,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
 }
 @list l0:level9 {
   mso-level-number-format: roman-lower;
@@ -1188,7 +1188,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
 }
 @list l1 {
   mso-list-id: 866942648;
@@ -1201,7 +1201,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 21.6pt;
   text-indent: -21.6pt;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1212,7 +1212,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1223,7 +1223,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1234,7 +1234,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1245,7 +1245,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1256,7 +1256,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1266,7 +1266,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
 }
 @list l1:level8 {
   mso-level-text: "%1.%2.%3.%4.%5.%6.%7.%8";
@@ -1274,7 +1274,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
 }
 @list l1:level9 {
   mso-level-text: "%1.%2.%3.%4.%5.%6.%7.%8.%9";
@@ -1282,7 +1282,7 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
 }
 /* ordered list */
 @list l2 {
@@ -1571,8 +1571,8 @@ table.MsoNormalTable {
   mso-para-margin: 0cm;
   mso-para-margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
-  font-size: 10.0pt;
-  font-family: "EB Garamond",serif;
+  font-size: 10pt;
+  font-family: "EB Garamond", serif;
 }
 
 ol {
@@ -1699,8 +1699,8 @@ p.Sourcecode, li.Sourcecode, div.Sourcecode, pre.Sourcecode, pre {
   text-align: left;
   mso-pagination: widow-orphan;
   tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229pt 274.8pt 320.6pt 366.4pt 412.2pt 458pt 503.8pt 549.6pt 595.4pt 641.2pt 687pt 732.8pt;
-  font-size: 10.0pt;
-  font-family: "Courier Prime",monospace;
+  font-size: 10pt;
+  font-family: "Courier Prime", monospace;
   mso-fareast-font-family: Calibri;
   mso-bidi-font-family: "Courier New";
   mso-ansi-language: EN-GB;
@@ -1718,7 +1718,7 @@ p.pseudocode, li.pseudocode, div.pseudocode {
   mso-pagination: widow-orphan;
   tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229pt 274.8pt 320.6pt 366.4pt 412.2pt 458pt 503.8pt 549.6pt 595.4pt 641.2pt 687pt 732.8pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   mso-fareast-font-family: Calibri;
   mso-bidi-font-family: "Courier New";
   mso-ansi-language: EN-GB;
@@ -1738,9 +1738,9 @@ p.Biblio, li.Biblio, div.Biblio, p.NormRef, li.NormRef, div.NormRef {
   mso-pagination: widow-orphan;
   font-size: 10.5pt;
   font-weight: normal;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1759,9 +1759,9 @@ p.FigureTitle {
   tab-stops: 20.15pt;
   font-size: 11pt;
   font-weight: bold;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1780,9 +1780,9 @@ p.SourceTitle {
   tab-stops: 20.15pt;
   font-size: 11pt;
   font-weight: bold;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1801,9 +1801,9 @@ p.AdmonitionTitle, p.RecommendationTitle, p.RecommendationTestTitle {
   tab-stops: 20.15pt;
   font-size: 11pt;
   font-weight: bold;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1821,9 +1821,9 @@ p.TableTitle, p.ListTitle {
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
   font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1840,14 +1840,14 @@ p.Note, div.Note, li.Note, p.TableFootnote, div.TableFootnote, li.TableFootnote 
   mso-pagination: widow-orphan;
   tab-stops: 2cm;
   mso-bidi-font-size: 11pt;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
 p.Note, li.Note, p.TableFootnote, div.TableFootnote, li.TableFootnote {
-  font-size: 10.0pt;
-  font-family: "EB Garamond",serif;
+  font-size: 10pt;
+  font-family: "EB Garamond", serif;
 }
 
 p.ANNEX, li.ANNEX, div.ANNEX {
@@ -1871,9 +1871,9 @@ p.ANNEX, li.ANNEX, div.ANNEX {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1895,9 +1895,9 @@ p.BiblioTitle, li.BiblioTitle, div.BiblioTitle {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -1916,9 +1916,9 @@ p.Definition, li.Definition, div.Definition {
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
   font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1940,9 +1940,9 @@ p.ForewordTitle, li.ForewordTitle, div.ForewordTitle {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -1966,9 +1966,9 @@ p.IntroTitle, li.IntroTitle, div.IntroTitle {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   page-break-before: always;
@@ -1991,9 +1991,9 @@ p.TitlePageSubhead, li.TitlePageSubhead, div.TitlePageSubhead {
   tab-stops: 20.15pt;
   font-size: 10.5pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2012,9 +2012,9 @@ p.Terms, li.Terms, div.Terms {
   mso-hyphenate: none;
   tab-stops: 20.15pt;
   font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2032,9 +2032,9 @@ p.AltTerms, li.AltTerms, div.AltTerms {
   mso-hyphenate: none;
   tab-stops: 20.15pt;
   font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2052,9 +2052,9 @@ p.DeprecatedTerms, li.DeprecatedTerms, div.DeprecatedTerms {
   mso-hyphenate: none;
   tab-stops: 20.15pt;
   font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2071,9 +2071,9 @@ p.TermNum, li.TermNum, div.TermNum {
   page-break-after: avoid;
   tab-stops: 20.15pt;
   font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2097,9 +2097,9 @@ p.zzContents, li.zzContents, div.zzContents {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2122,9 +2122,9 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2146,9 +2146,9 @@ p.zzCopyright, li.zzCopyright {
   padding: 0cm;
   mso-padding-alt: 1pt 4pt 1pt 4pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2194,9 +2194,9 @@ p.zzSTDTitle, li.zzSTDTitle, div.zzSTDTitle {
   tab-stops: 20.15pt;
   font-size: 16pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2218,9 +2218,9 @@ p.zzSTDTitle1, li.zzSTDTitle1, div.zzSTDTitle1 {
   tab-stops: 20.15pt;
   font-size: 16pt;
   mso-bidi-font-size: 11pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2236,14 +2236,14 @@ p.Quote, li.Quote, div.Quote {
   line-height: 12pt;
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
 p.Quote, li.Quote {
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
 }
 
 p.QuoteAttribution {
@@ -2257,9 +2257,9 @@ p.QuoteAttribution {
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2276,13 +2276,13 @@ p.Admonition, li.Admonition, div.Admonition {
   mso-border-themecolor: accent1;
   padding: 0cm;
   mso-padding-alt: 10pt 10pt 10pt 10pt;
-  mso-ascii-font-family: "EB Garamond",serif;
+  mso-ascii-font-family: "EB Garamond", serif;
   mso-ascii-theme-font: minor-latin;
-  mso-fareast-font-family: "EB Garamond",serif;
+  mso-fareast-font-family: "EB Garamond", serif;
   mso-fareast-theme-font: minor-fareast;
-  mso-hansi-font-family: "EB Garamond",serif;
+  mso-hansi-font-family: "EB Garamond", serif;
   mso-hansi-theme-font: minor-latin;
-  mso-bidi-font-family: "EB Garamond",serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-bidi-theme-font: minor-bidi;
   color: #4472C4;
   mso-themecolor: accent1;
@@ -2291,7 +2291,7 @@ p.Admonition, li.Admonition, div.Admonition {
 
 p.Admonition, li.Admonition {
   font-size: 12pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
   font-style: italic;
 }
 
@@ -2307,7 +2307,7 @@ p.Code, li.Code, div.Code {
   tab-stops: 20.15pt;
   font-size: 9pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Courier Prime",monospace;
+  font-family: "Courier Prime", monospace;
   mso-fareast-font-family: Calibri;
   mso-bidi-font-family: "Source Sans Pro";
   mso-ansi-language: EN-GB;
@@ -2325,9 +2325,9 @@ p.Formula, li.Formula, div.Formula {
   mso-pagination: widow-orphan;
   tab-stops: right 487.45pt;
   font-size: 10.5pt;
-  font-family: "EB Garamond",serif;
-  mso-fareast-font-family: "EB Garamond",serif;
-  mso-bidi-font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
+  mso-fareast-font-family: "EB Garamond", serif;
+  mso-bidi-font-family: "EB Garamond", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2442,8 +2442,8 @@ table.MsoISOTable, table.MsoISOTableBig {
   mso-yfti-tbllook: 480;
   mso-border-insideh: 0.75pt solid windowtext;
   mso-border-insidev: 0.75pt solid windowtext;
-  font-size: 10.0pt;
-  font-family: "EB Garamond",serif;
+  font-size: 10pt;
+  font-family: "EB Garamond", serif;
 }
 
 table.MsoISOTable th, table.MsoISOTableBig th {
@@ -2464,11 +2464,11 @@ table.MsoNormalTable th, table.MsoNormalTable td {
 }
 
 table.MsoISOTable p, table.MsoISOTableBig p {
-  font-size: 10.0pt;
+  font-size: 10pt;
 }
 
 table.recommendclass, table.recommendclass p {
-  font-size: 10.0pt;
+  font-size: 10pt;
 }
 
 table.MsoTableGrid {
@@ -2485,8 +2485,8 @@ table.MsoTableGrid {
   mso-para-margin: 0cm;
   mso-para-margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
-  font-size: 10.0pt;
-  font-family: "EB Garamond",serif;
+  font-size: 10pt;
+  font-family: "EB Garamond", serif;
 }
 
 div.formula {
@@ -2536,7 +2536,7 @@ a.TableFootnoteRef, span.TableFootnoteRef {
 }
 
 aside {
-  font-size: 10.0pt;
+  font-size: 10pt;
 }
 
 .example-title {
@@ -2547,8 +2547,8 @@ aside {
 p.example, li.example, td.example {
   margin-right: 0pt;
   margin-left: 0pt;
-  font-size: 10.0pt;
-  font-family: "EB Garamond",serif;
+  font-size: 10pt;
+  font-family: "EB Garamond", serif;
 }
 
 div.example {
@@ -2563,19 +2563,19 @@ p.example, li.example, div.example, td.example {
 }
 
 td.example p.MsoListParagraph {
-  font-size: 10.0pt;
+  font-size: 10pt;
 }
 
 div.example p.MsoListParagraph {
-  font-size: 10.0pt;
+  font-size: 10pt;
 }
 
 div.Note p.MsoListParagraph {
-  font-size: 10.0pt;
+  font-size: 10pt;
 }
 
 div.Note span.stem {
-  font-size: 10.0pt;
+  font-size: 10pt;
 }
 
 div.Note p.Sourcecode, div.Note pre.Sourcecode {
@@ -2584,13 +2584,13 @@ div.Note p.Sourcecode, div.Note pre.Sourcecode {
 }
 
 div.Note table.dl {
-  font-size: 10.0pt;
+  font-size: 10pt;
   margin-left: 1cm;
 }
 
 span.note_label, span.example_label, td.example_label, td.note_label {
-  font-size: 10.0pt;
-  font-family: "EB Garamond",serif;
+  font-size: 10pt;
+  font-family: "EB Garamond", serif;
 }
 
 table.dl {
@@ -2602,7 +2602,7 @@ table.dl {
 
 div.license, p.license {
   font-size: 8pt;
-  font-family: "EB Garamond",serif;
+  font-family: "EB Garamond", serif;
 }
 
 div.warning p {
@@ -2638,26 +2638,58 @@ span.AdmittedLabel, span.DeprecatedLabel {
 
 <p class="MsoNormal" align="right" style="text-align:right">
   <span lang="EN-GB" style="mso-no-proof:yes;font-size:10.0pt" xml:lang="EN-GB">Submission Date: 2029-03-28</span>
-</p><p class="MsoNormal">&#xA0;</p></div>
-    <p class="MsoNormal">
-      <br clear="all" class="section"/>
-    </p>
-    <div class="WordSection2"><div class="license">
-  <div class="boilerplate-license">
+</p>
 
-<div><a name="_45f6bdf5-80f3-f775-9740-2adafc90b1f7" id="_45f6bdf5-80f3-f775-9740-2adafc90b1f7"></a><p class="TitlePageSubhead">License Agreement</p>
+<p class="MsoNormal" align="right" style="text-align:right">
+  <span lang="EN-GB" style="mso-no-proof:yes;font-size:10.0pt" xml:lang="EN-GB">Approval Date: 2029-05-29</span>
+</p>
 
-<p class="license"><a name="_772872dd-928c-666f-92c5-676f7f5d3071" id="_772872dd-928c-666f-92c5-676f7f5d3071"></a>Use of this document is subject to the license agreement at <a href="https://www.ogc.org/license">https://www.ogc.org/license</a></p>
-</div>
-</div>
+<p class="MsoNormal" align="right" style="text-align:right">
+  <span lang="EN-GB" style="mso-no-proof:yes;font-size:10.0pt" xml:lang="EN-GB">Publication Date: 2029-06-03</span>
+</p>
+
+<p class="MsoNormal" align="right" style="text-align:right">
+  <span lang="EN-GB" style="mso-no-proof:yes;font-size:10.0pt" xml:lang="EN-GB">External identifier of this OGC&#xAE; document: http://www.opengis.net/doc/POL-NTS/DEF-1/1.3</span>
+</p>
+
+<p class="MsoNormal" align="right" style="text-align:right">
+  <span lang="EN-GB" style="mso-no-proof:yes;font-size:10.0pt" xml:lang="EN-GB">Internal reference number of this OGC&#xAE; document: 09-048r6</span>
+</p>
 
 
-</div>
 
-<span lang="EN-US" style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif; mso-fareast-font-family:&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language: EN-US;mso-bidi-language:AR-SA" xml:lang="EN-US"><br clear="all" style="mso-special-character:line-break;page-break-before:always">
-</br>
 
-</span><div class="authority"><div class="boilerplate-copyright">
+<p class="MsoNormal" align="right" style="text-align:right">
+  <span lang="EN-GB" style="mso-no-proof:yes;font-size:10.0pt" xml:lang="EN-GB">Version: 27.0</span>
+</p>
+
+
+<p class="MsoNormal" align="right" style="text-align:right">
+  <span lang="EN-GB" style="mso-no-proof:yes;font-size:10.0pt" xml:lang="EN-GB">Category: Policy</span>
+</p>
+
+
+
+
+
+
+<p class="MsoNormal" align="right" style="text-align:right">
+  <span lang="EN-GB" style="mso-no-proof:yes;font-size:10.0pt" xml:lang="EN-GB">Editors: Gobe Hobona, Simon Cox</span>
+</p>
+
+
+<p class="MsoNormal" align="center" style="text-align:center;line-height:18.0pt;margin-bottom:0.0pt">
+  <b style="mso-bidi-font-weight:normal"><span lang="EN-GB" style="font-size:24.0pt" xml:lang="EN-GB">OGC Name Type Specification - definitions - part 1 &#x2013; basic name</span>
+</b>
+</p>
+
+<p class="MsoNormal" style="margin-top:100.0pt">
+  <span lang="EN-GB" xml:lang="EN-GB">
+    <o:p class="MsoNormal">&#xA0;</o:p>
+  </span>
+</p>
+
+<div class="boilerplate-copyright">
 
 <div><a name="_5fd8eaf0-67f0-99c8-cc0f-4aa9014be8dd" id="_5fd8eaf0-67f0-99c8-cc0f-4aa9014be8dd"></a><p class="TitlePageSubhead">Copyright notice</p>
 
@@ -2672,9 +2704,8 @@ span.AdmittedLabel, span.DeprecatedLabel {
 </div>
 </div>
 
-
-
-<div class="boilerplate-legal">
+<div class="warning">
+      <div class="boilerplate-legal">
 
 <div><a name="_7e312e4d-8814-893e-f10e-c3e51489bd3c" id="_7e312e4d-8814-893e-f10e-c3e51489bd3c"></a><p class="TitlePageSubhead">Notice</p>
 
@@ -2683,301 +2714,359 @@ span.AdmittedLabel, span.DeprecatedLabel {
 <p class="MsoNormal"><a name="_7dd2e025-00fe-425f-0a1c-a52493226acc" id="_7dd2e025-00fe-425f-0a1c-a52493226acc"></a>Further, an OGC Policy should not be referenced as required or mandatory technology in procurements.</p>
 </div>
 </div>
+        <div class="boilerplate-license">
+
+<div><a name="_45f6bdf5-80f3-f775-9740-2adafc90b1f7" id="_45f6bdf5-80f3-f775-9740-2adafc90b1f7"></a><p class="TitlePageSubhead">License Agreement</p>
+
+<p class="license"><a name="_772872dd-928c-666f-92c5-676f7f5d3071" id="_772872dd-928c-666f-92c5-676f7f5d3071"></a>Use of this document is subject to the license agreement at <a href="https://www.ogc.org/license">https://www.ogc.org/license</a></p>
+</div>
+</div>
+      </div>
+              
+
+
+<div style="mso-element:frame;mso-element-frame-hspace:7.1pt;mso-element-frame-vspace: 7.1pt;mso-element-wrap:auto;mso-element-anchor-vertical:page;mso-element-anchor-horizontal: page;mso-element-left:39.9pt;mso-element-top:693.25pt;mso-height-rule:exactly">
+
+<table cellspacing="0" cellpadding="0" hspace="0" vspace="0">
+ <tr>
+  <td valign="top" align="left" style="padding-top:7.1pt;padding-right:7.1pt;   padding-bottom:7.1pt;padding-left:7.1pt">
+  <p class="zzCover" align="left" style="margin-bottom:0cm;margin-bottom:.0001pt;   text-align:left;mso-hyphenate:none;tab-stops:99.0pt;mso-element:frame;   mso-element-frame-hspace:7.1pt;mso-element-frame-vspace:7.1pt;mso-element-wrap:   auto;mso-element-anchor-vertical:page;mso-element-anchor-horizontal:page;   mso-element-left:39.9pt;mso-element-top:693.25pt;mso-height-rule:exactly"><span lang="EN-GB" style="font-size:10.0pt;mso-color-alt:windowtext;font-weight:normal" xml:lang="EN-GB">Document
+  number:&#xA0;&#xA0;&#xA0;<span style="mso-tab-count:1">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0; </span><span class="SpellE"><span lang="EN-GB" style="font-size:10.0pt;font-weight:normal" xml:lang="EN-GB">09-048r6</span><span lang="EN-GB" style="font-size:10.0pt;   mso-color-alt:windowtext;font-weight:normal" xml:lang="EN-GB"><o:p class="MsoNormal"></o:p></span></span>
+
+  <p class="zzCover" align="left" style="margin-bottom:0cm;margin-bottom:.0001pt;   text-align:left;mso-hyphenate:none;tab-stops:99.0pt;mso-element:frame;   mso-element-frame-hspace:7.1pt;mso-element-frame-vspace:7.1pt;mso-element-wrap:   auto;mso-element-anchor-vertical:page;mso-element-anchor-horizontal:page;   mso-element-left:39.9pt;mso-element-top:693.25pt;mso-height-rule:exactly"><span lang="EN-GB" style="font-size:10.0pt;mso-color-alt:windowtext;font-weight:normal" xml:lang="EN-GB">Document
+  type:&#xA0;&#xA0;&#xA0;<span style="mso-tab-count:1">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0; </span><span class="SpellE">OGC</span><sup>&#xAE;</sup> </span><span lang="EN-GB" style="font-size:10.0pt;font-weight:normal" xml:lang="EN-GB">Policy</span><span lang="EN-GB" style="font-size:10.0pt;   mso-color-alt:windowtext;font-weight:normal" xml:lang="EN-GB"><o:p class="MsoNormal"></o:p></span></p>
+  
+  <p class="zzCover" align="left" style="margin-bottom:0cm;margin-bottom:.0001pt;   text-align:left;mso-hyphenate:none;tab-stops:99.0pt;mso-element:frame;   mso-element-frame-hspace:7.1pt;mso-element-frame-vspace:7.1pt;mso-element-wrap:   auto;mso-element-anchor-vertical:page;mso-element-anchor-horizontal:page;   mso-element-left:39.9pt;mso-element-top:693.25pt;mso-height-rule:exactly"><span lang="EN-GB" style="font-size:10.0pt;mso-color-alt:windowtext;font-weight:normal" xml:lang="EN-GB">Document
+  subtype:&#xA0;&#xA0;&#xA0;<span style="mso-tab-count:1">&#xA0;&#xA0;&#xA0; </span><o:p class="MsoNormal"></o:p></span></p>
+
+  <p class="zzCover" align="left" style="margin-bottom:0cm;margin-bottom:.0001pt;   text-align:left;mso-hyphenate:none;tab-stops:99.0pt;mso-element:frame;   mso-element-frame-hspace:7.1pt;mso-element-frame-vspace:7.1pt;mso-element-wrap:   auto;mso-element-anchor-vertical:page;mso-element-anchor-horizontal:page;   mso-element-left:39.9pt;mso-element-top:693.25pt;mso-height-rule:exactly"><span lang="EN-GB" style="font-size:10.0pt;mso-color-alt:windowtext;font-weight:normal" xml:lang="EN-GB">Document
+  stage:&#xA0;&#xA0;&#xA0;<span style="mso-tab-count:1">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0; </span>Draft<o:p class="MsoNormal"></o:p></span></p>
+  <p class="zzCover" align="left" style="margin-bottom:0cm;margin-bottom:.0001pt;   text-align:left;mso-hyphenate:none;tab-stops:99.0pt;mso-element:frame;   mso-element-frame-hspace:7.1pt;mso-element-frame-vspace:7.1pt;mso-element-wrap:   auto;mso-element-anchor-vertical:page;mso-element-anchor-horizontal:page;   mso-element-left:39.9pt;mso-element-top:693.25pt;mso-height-rule:exactly"><span lang="EN-GB" style="font-size:10.0pt;mso-color-alt:windowtext;font-weight:normal" xml:lang="EN-GB">Document
+  language:&#xA0;<span style="mso-tab-count:1">&#xA0;&#xA0;&#xA0; </span>English</span><span lang="EN-GB" style="font-size:8.0pt;mso-bidi-font-size:10.0pt;mso-color-alt:   windowtext" xml:lang="EN-GB"><o:p class="MsoNormal"></o:p></span></p>
+  </span>
+ </p>
+</td>
+
+</tr>
+
+
+
+
+
+
+</table></div><p class="MsoNormal">&#xA0;</p></div>
+    <p class="MsoNormal">
+      <br clear="all" class="section"/>
+    </p>
+    <div class="WordSection2"><div class="license">
+  <div><a name="boilerplate-license-destination" id="boilerplate-license-destination"></a></div>
+
+
+</div>
+
+<span lang="EN-US" style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif; mso-fareast-font-family:&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language: EN-US;mso-bidi-language:AR-SA" xml:lang="EN-US"><br clear="all" style="mso-special-character:line-break;page-break-before:always">
+</br>
+
+</span><div class="authority">
+
+
+
+
 
 <div class="boilerplate-feedback">
 
 </div>
 </div><p class="MsoNormal"><br clear="all" style="mso-special-character:line-break;page-break-before:always"/></p><div class="TOC"><a name="_13d7055e-30fc-845a-c60e-8972faf092d9" id="_13d7055e-30fc-845a-c60e-8972faf092d9"></a><p class="zzContents">Contents</p><p class="MsoToc1"><span lang="EN-GB" xml:lang="EN-GB"><span style="mso-element:field-begin"></span><span style="mso-spacerun:yes">&#xA0;</span>TOC \o "1-2" \h \z \u <span style="mso-element:field-separator"></span></span>
 <span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc791933589">Copyright notice<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000001">Copyright notice<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc791933589 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000001 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc069400835">Note<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000002">Note<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc069400835 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000002 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc571289682">License Agreement<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000003">License Agreement<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc571289682 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000003 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc976319204">Notice<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000004">Notice<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc976319204 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000004 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc313784966">I. Abstract<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000005">I<span class="fmt-clause-delim">.</span> Abstract<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc313784966 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000005 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc373476143">II. Keywords<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000006">II<span class="fmt-clause-delim">.</span> Keywords<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc373476143 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000006 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc823455720">III. Preface<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000007">III<span class="fmt-clause-delim">.</span> Preface<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc823455720 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000007 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc701798374">IV. Security considerations<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000008">IV<span class="fmt-clause-delim">.</span> Security considerations<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc701798374 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000008 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc922001050">V. Submitting Organizations<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000009">V<span class="fmt-clause-delim">.</span> Submitting Organizations<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc922001050 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000009 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc018823608">VI. Submitters<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000010">VI<span class="fmt-clause-delim">.</span> Submitters<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc018823608 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000010 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc815740094">1. Scope<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000011">1<span class="fmt-clause-delim">.</span> Scope<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc815740094 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000011 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc017620430">2. Conformance<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000012">2<span class="fmt-clause-delim">.</span> Conformance<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc017620430 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000012 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc503947256">3. Normative references<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000013">3<span class="fmt-clause-delim">.</span> Normative references<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc503947256 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000013 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc595938364">4. Terms and definitions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000014">4<span class="fmt-clause-delim">.</span> Terms and definitions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc595938364 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000014 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc886231765">4.1. Terms and definitions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000015">4.1<span class="fmt-clause-delim">.</span> Terms and definitions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc886231765 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000015 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc141743482">5. Conventions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000016">5<span class="fmt-clause-delim">.</span> Conventions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc141743482 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000016 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc066778388">6. Naming Rule<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000017">6<span class="fmt-clause-delim">.</span> Naming Rule<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc066778388 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000017 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc044472765">6.1. OGC name schemes<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000018">6.1<span class="fmt-clause-delim">.</span> OGC name schemes<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc044472765 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000018 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc177738262">6.2. Production rule for definition URIs<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000019">6.2<span class="fmt-clause-delim">.</span> Production rule for definition URIs<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc177738262 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000019 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc620516965">6.3. Compact URIs<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000020">6.3<span class="fmt-clause-delim">.</span> Compact URIs<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc620516965 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000020 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc797459320">7. Name Assignment and Resolution<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000021">7<span class="fmt-clause-delim">.</span> Name Assignment and Resolution<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc797459320 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000021 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc173251674">7.1. Definition types<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000022">7.1<span class="fmt-clause-delim">.</span> Definition types<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc173251674 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000022 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc977229693">7.2. Authorities<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000023">7.2<span class="fmt-clause-delim">.</span> Authorities<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc977229693 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000023 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc479037374">7.3. Names<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000024">7.3<span class="fmt-clause-delim">.</span> Names<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc479037374 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000024 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc823513403">7.4. Names for EPSG definitions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000025">7.4<span class="fmt-clause-delim">.</span> Names for EPSG definitions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc823513403 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000025 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc280526500">7.5. Description<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000026">7.5<span class="fmt-clause-delim">.</span> Description<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc280526500 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000026 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc550290059">7.6. Resolution of the Same Definition to Different Encodings<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000027">7.6<span class="fmt-clause-delim">.</span> Resolution of the Same Definition to Different Encodings<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc550290059 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000027 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc562595822">7.7. Assigning and Handling Name Aliases<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000028">7.7<span class="fmt-clause-delim">.</span> Assigning and Handling Name Aliases<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc562595822 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000028 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc818626107"><b>Annex A</b> (informative) <b>Background</b><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000029"><b>Annex A</b> (informative) <b>Background</b><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc818626107 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000029 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc770752422">A.1. Introduction<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000030">A.1<span class="fmt-clause-delim">.</span> Introduction<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc770752422 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000030 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc491258837">A.2. URNs for Coordinate Reference Systems<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000031">A.2<span class="fmt-clause-delim">.</span> URNs for Coordinate Reference Systems<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc491258837 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000031 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc330773751">A.3. URNs and URLs<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000032">A.3<span class="fmt-clause-delim">.</span> URNs and URLs<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc330773751 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000032 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc824405902">A.4. URN and schema component designators<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000033">A.4<span class="fmt-clause-delim">.</span> URN and schema component designators<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc824405902 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000033 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc606977227"><b>Annex B</b> (informative) <b>Revision History</b><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000034"><b>Annex B</b> (informative) <b>Revision History</b><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc606977227 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000034 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc451868788">Bibliography<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000035">Bibliography<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc451868788 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000035 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span lang="EN-GB" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span><span lang="EN-GB" xml:lang="EN-GB"><o:p class="MsoNormal">&#xA0;</o:p></span></p>
-</div><p class="MsoNormal"><br clear="all" style="mso-special-character:line-break;page-break-before:always"/></p><div><a name="_25e34fd5-d649-b291-9c59-a529ab1a94c2" id="_25e34fd5-d649-b291-9c59-a529ab1a94c2"></a><h1 class="AbstractTitle">I.<span style="mso-tab-count:1">&#xA0; </span>Abstract</h1><p class="MsoNormal"><a name="_e4e3e8d4-3d0d-3604-9f5a-c7669e135e9e" id="_e4e3e8d4-3d0d-3604-9f5a-c7669e135e9e"></a>The mission of the OGC Naming Authority (OGC-NA) is to provide the means through which OGC resources such as OGC documents, namespaces and ontologies can be controlled and managed such that they can provide clear and well-defined names and definitions. In the terminology defined in ISO 19135, OGC-NA is the Control Body for the register of OGC Names. This document specifies a rule for constructing OGC names that may be used for identifying definitions, as well as rules for formally representing the meanings of the definitions.</p></div><div class="Section3"><a name="_3be6b4ea-2342-78df-d912-def9cc42bd29" id="_3be6b4ea-2342-78df-d912-def9cc42bd29"></a><h1 class="IntroTitle">II.<span style="mso-tab-count:1">&#xA0; </span>Keywords</h1><p class="MsoNormal">The following are keywords to be used by search engines and document catalogues.</p><p class="MsoNormal">ogcdoc, OGC document, policy, naming authority, definitions</p></div><p class="MsoNormal"><br clear="all" style="mso-special-character:line-break;page-break-before:always"/></p><div><a name="_b4ae0685-ec0f-a8b2-2b70-790430757c77" id="_b4ae0685-ec0f-a8b2-2b70-790430757c77"></a><h1 class="ForewordTitle">III.<span style="mso-tab-count:1">&#xA0; </span>Preface</h1><p class="MsoNormal"><a name="_71cfbd01-1a98-470f-a176-5de7e109ce64" id="_71cfbd01-1a98-470f-a176-5de7e109ce64"></a>This document specifies a rule for constructing OGC names that may be used for identifying definitions.</p></div><div class="Section3"><a name="_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b" id="_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b"></a><h1 class="IntroTitle">IV.<span style="mso-tab-count:1">&#xA0; </span>Security considerations</h1><p class="MsoNormal"><a name="_927733ee-e695-c49f-5120-5f08eaf68e0c" id="_927733ee-e695-c49f-5120-5f08eaf68e0c"></a>No security considerations have been made for this document.</p></div><div class="Section3"><a name="_20cdc9ef-eff8-899b-6a09-43caa91e8f79" id="_20cdc9ef-eff8-899b-6a09-43caa91e8f79"></a><h1 class="IntroTitle">V.<span style="mso-tab-count:1">&#xA0; </span>Submitting Organizations</h1><p class="MsoNormal">The following organizations submitted this Document to the Open Geospatial Consortium (OGC):</p><div class="ul_wrap"><p style="mso-list:l3 level1 lfo1;" class="MsoListParagraphCxSpFirst"><a name="_71aeb802-db92-87b3-8b15-2a8baa829f5e" id="_71aeb802-db92-87b3-8b15-2a8baa829f5e"></a>OGC</p>
-<p style="mso-list:l3 level1 lfo1;" class="MsoListParagraphCxSpLast"><a name="_ca40f3e4-03b5-e45c-b281-80d8736e19c7" id="_ca40f3e4-03b5-e45c-b281-80d8736e19c7"></a>CSIRO</p></div></div><div class="Section3"><a name="_7e1e502b-fd1f-f05e-8588-3004114a45d8" id="_7e1e502b-fd1f-f05e-8588-3004114a45d8"></a><h1 class="IntroTitle">VI.<span style="mso-tab-count:1">&#xA0; </span>Submitters</h1><p class="MsoNormal"><a name="_6e1b734b-e32c-864b-59a1-81792b76695c" id="_6e1b734b-e32c-864b-59a1-81792b76695c"></a>All questions regarding this submission should be directed to the editor or the submitters:</p><div align="center" class="table_container"><table class="MsoISOTable" style="mso-table-anchor-horizontal:column;mso-table-overlap:never;border-spacing:0;border-width:1px;"><a name="_4dbdb442-31bb-137d-96ce-71a5c0489d77" id="_4dbdb442-31bb-137d-96ce-71a5c0489d77"></a><tbody><tr><td valign="middle" align="left" style="border-top:solid windowtext 1.5pt;mso-border-top-alt:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;mso-border-bottom-alt:solid windowtext 1.0pt;page-break-after:avoid;">Name</td><td valign="middle" align="left" style="border-top:solid windowtext 1.5pt;mso-border-top-alt:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;mso-border-bottom-alt:solid windowtext 1.0pt;page-break-after:avoid;">Affiliation</td></tr><tr><td valign="middle" align="left" style="border-top:none;mso-border-top-alt:none;border-bottom:solid windowtext 1.0pt;mso-border-bottom-alt:solid windowtext 1.0pt;page-break-after:avoid;">Gobe Hobona</td><td valign="middle" align="left" style="border-top:none;mso-border-top-alt:none;border-bottom:solid windowtext 1.0pt;mso-border-bottom-alt:solid windowtext 1.0pt;page-break-after:avoid;">OGC</td></tr><tr><td valign="middle" align="left" style="border-top:none;mso-border-top-alt:none;border-bottom:solid windowtext 1.5pt;mso-border-bottom-alt:solid windowtext 1.5pt;page-break-after:auto;">Simon Cox</td><td valign="middle" align="left" style="border-top:none;mso-border-top-alt:none;border-bottom:solid windowtext 1.5pt;mso-border-bottom-alt:solid windowtext 1.5pt;page-break-after:auto;">CSIRO</td></tr></tbody></table></div></div><p class="MsoNormal">&#xA0;</p></div>
+</div><p class="MsoNormal"><br clear="all" style="mso-special-character:line-break;page-break-before:always"/></p><div><a name="_25e34fd5-d649-b291-9c59-a529ab1a94c2" id="_25e34fd5-d649-b291-9c59-a529ab1a94c2"></a><h1 class="AbstractTitle">I<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Abstract</h1><p class="MsoNormal"><a name="_e4e3e8d4-3d0d-3604-9f5a-c7669e135e9e" id="_e4e3e8d4-3d0d-3604-9f5a-c7669e135e9e"></a>The mission of the OGC Naming Authority (OGC-NA) is to provide the means through which OGC resources such as OGC documents, namespaces and ontologies can be controlled and managed such that they can provide clear and well-defined names and definitions. In the terminology defined in ISO 19135, OGC-NA is the Control Body for the register of OGC Names. This document specifies a rule for constructing OGC names that may be used for identifying definitions, as well as rules for formally representing the meanings of the definitions.</p></div><div class="Section3"><a name="_3be6b4ea-2342-78df-d912-def9cc42bd29" id="_3be6b4ea-2342-78df-d912-def9cc42bd29"></a><h1 class="IntroTitle">II<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Keywords</h1><p class="MsoNormal">The following are keywords to be used by search engines and document catalogues.</p><p class="MsoNormal">ogcdoc, OGC document, policy, naming authority, definitions</p></div><p class="MsoNormal"><br clear="all" style="mso-special-character:line-break;page-break-before:always"/></p><div><a name="_b4ae0685-ec0f-a8b2-2b70-790430757c77" id="_b4ae0685-ec0f-a8b2-2b70-790430757c77"></a><h1 class="ForewordTitle">III<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Preface</h1><p class="MsoNormal"><a name="_71cfbd01-1a98-470f-a176-5de7e109ce64" id="_71cfbd01-1a98-470f-a176-5de7e109ce64"></a>This document specifies a rule for constructing OGC names that may be used for identifying definitions.</p></div><div class="Section3"><a name="_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b" id="_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b"></a><h1 class="IntroTitle">IV<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Security considerations</h1><p class="MsoNormal"><a name="_927733ee-e695-c49f-5120-5f08eaf68e0c" id="_927733ee-e695-c49f-5120-5f08eaf68e0c"></a>No security considerations have been made for this document.</p></div><div class="Section3"><a name="_20cdc9ef-eff8-899b-6a09-43caa91e8f79" id="_20cdc9ef-eff8-899b-6a09-43caa91e8f79"></a><h1 class="IntroTitle">V<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Submitting Organizations</h1><p class="MsoNormal">The following organizations submitted this Document to the Open Geospatial Consortium (OGC):</p><div class="ul_wrap"><p style="mso-list:l3 level1 lfo1;" class="MsoListParagraphCxSpFirst"><a name="_71aeb802-db92-87b3-8b15-2a8baa829f5e" id="_71aeb802-db92-87b3-8b15-2a8baa829f5e"></a>OGC</p>
+<p style="mso-list:l3 level1 lfo1;" class="MsoListParagraphCxSpLast"><a name="_ca40f3e4-03b5-e45c-b281-80d8736e19c7" id="_ca40f3e4-03b5-e45c-b281-80d8736e19c7"></a>CSIRO</p></div></div><div class="Section3"><a name="_7e1e502b-fd1f-f05e-8588-3004114a45d8" id="_7e1e502b-fd1f-f05e-8588-3004114a45d8"></a><h1 class="IntroTitle">VI<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Submitters</h1><p class="MsoNormal"><a name="_6e1b734b-e32c-864b-59a1-81792b76695c" id="_6e1b734b-e32c-864b-59a1-81792b76695c"></a>All questions regarding this submission should be directed to the editor or the submitters:</p><div align="center" class="table_container"><table class="MsoISOTable" style="mso-table-anchor-horizontal:column;mso-table-overlap:never;border-spacing:0;border-width:1px;"><a name="_4dbdb442-31bb-137d-96ce-71a5c0489d77" id="_4dbdb442-31bb-137d-96ce-71a5c0489d77"></a><tbody><tr><td valign="middle" align="left" style="border-top:solid windowtext 1.5pt;mso-border-top-alt:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;mso-border-bottom-alt:solid windowtext 1.0pt;page-break-after:avoid;">Name</td><td valign="middle" align="left" style="border-top:solid windowtext 1.5pt;mso-border-top-alt:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;mso-border-bottom-alt:solid windowtext 1.0pt;page-break-after:avoid;">Affiliation</td></tr><tr><td valign="middle" align="left" style="border-top:none;mso-border-top-alt:none;border-bottom:solid windowtext 1.0pt;mso-border-bottom-alt:solid windowtext 1.0pt;page-break-after:avoid;">Gobe Hobona</td><td valign="middle" align="left" style="border-top:none;mso-border-top-alt:none;border-bottom:solid windowtext 1.0pt;mso-border-bottom-alt:solid windowtext 1.0pt;page-break-after:avoid;">OGC</td></tr><tr><td valign="middle" align="left" style="border-top:none;mso-border-top-alt:none;border-bottom:solid windowtext 1.5pt;mso-border-bottom-alt:solid windowtext 1.5pt;page-break-after:auto;">Simon Cox</td><td valign="middle" align="left" style="border-top:none;mso-border-top-alt:none;border-bottom:solid windowtext 1.5pt;mso-border-bottom-alt:solid windowtext 1.5pt;page-break-after:auto;">CSIRO</td></tr></tbody></table></div></div><p class="MsoNormal">&#xA0;</p></div>
     <p class="MsoNormal">
       <br clear="all" class="section"/>
     </p>
     <div class="WordSection3">
       <div>
         <a name="_b52692e9-a023-858a-8c1e-67ec6187c92b" id="_b52692e9-a023-858a-8c1e-67ec6187c92b"></a>
-        <h1>1.<span style="mso-tab-count:1">&#xA0; </span>Scope</h1>
+        <h1>1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Scope</h1>
         <p class="MsoNormal"><a name="_ec749b49-e725-3092-bd2d-f36d26f1401c" id="_ec749b49-e725-3092-bd2d-f36d26f1401c"></a>An OGC name may be provided for a definition of a type of object broadly classified as a &#x201C;concept&#x201D; or system parameter, including:</p>
         <div class="ul_wrap"><p style="mso-list:l3 level1 lfo2;" class="MsoListParagraphCxSpFirst"><a name="_eda49ff2-df8d-0896-804b-1c3f92bc0be1" id="_eda49ff2-df8d-0896-804b-1c3f92bc0be1"></a>Coordinate Reference Systems (CRSs) and related objects.
 </p>
@@ -2997,47 +3086,47 @@ span.AdmittedLabel, span.DeprecatedLabel {
       </div>
       <div>
         <a name="Conformance" id="Conformance"></a>
-        <h1>2.<span style="mso-tab-count:1">&#xA0; </span>Conformance</h1>
+        <h1>2<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Conformance</h1>
         <p class="MsoNormal"><a name="_515c318b-4bf0-d77e-93c0-f04a996467fc" id="_515c318b-4bf0-d77e-93c0-f04a996467fc"></a>This policy defines part 1 of the OGC name-type specification for definitions.</p>
         <p class="MsoNormal"><a name="_dd2c6767-74be-273d-487b-eb186185852a" id="_dd2c6767-74be-273d-487b-eb186185852a"></a>Conformance with this policy shall be checked using the naming rule and naming assignment policy defined in this document.</p>
       </div>
-      <div><h1>3.<span style="mso-tab-count:1">&#xA0; </span>Normative references</h1>
+      <div><h1>3<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Normative references</h1>
 <p class="MsoNormal"><a name="_49996d2b-65c1-916b-9bbf-42b933aa0025" id="_49996d2b-65c1-916b-9bbf-42b933aa0025"></a>The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</p>
-<p class="NormRef"><a name="OGC_08-131r3" id="OGC_08-131r3"></a>Policy SWG, Open Geospatial Consortium: OGC&#xA0;08-131r3, <i>The Specification Model&#x2009;&#x2014;&#x2009;Standard for Modular specifications</i>. Open Geospatial Consortium (2009). <a href="https://docs.ogc.org/pol/08-131r3/08-131r3/pdf">https://docs.ogc.org/pol/08-131r3/08-131r3/pdf</a>.</p>
-<p class="NormRef"><a name="OGC_06-121r9" id="OGC_06-121r9"></a>Arliss Whiteside, Jim Greenwood, Open Geospatial Consortium: OGC&#xA0;06-121r9, <i>OGC Web Service Common Implementation Specification</i>. Open Geospatial Consortium (2010). <a href="https://docs.ogc.org/is/06-121r9/06-121r9/pdf">https://docs.ogc.org/is/06-121r9/06-121r9/pdf</a>.</p>
+<p class="NormRef"><a name="OGC_08-131r3" id="OGC_08-131r3"></a>Policy SWG, Open Geospatial Consortium (OGC): OGC&#xA0;08-131r3, <i>The Specification Model&#x2009;&#x2014;&#x2009;Standard for Modular specifications</i>. Open Geospatial Consortium (2009). <a href="https://docs.ogc.org/pol/08-131r3/08-131r3/pdf">https://docs.ogc.org/pol/08-131r3/08-131r3/pdf</a>.</p>
+<p class="NormRef"><a name="OGC_06-121r9" id="OGC_06-121r9"></a>Arliss Whiteside, Jim Greenwood, Open Geospatial Consortium (OGC): OGC&#xA0;06-121r9, <i>OGC Web Service Common Implementation Specification</i>. Open Geospatial Consortium (2010). <a href="https://docs.ogc.org/is/06-121r9/06-121r9/pdf">https://docs.ogc.org/is/06-121r9/06-121r9/pdf</a>.</p>
 </div>
       <div>
         <a name="_b68dcd45-0d29-c1f6-1727-0ea64c41fdd2" id="_b68dcd45-0d29-c1f6-1727-0ea64c41fdd2"></a>
-        <h1>4.<span style="mso-tab-count:1">&#xA0; </span>Terms and definitions</h1>
+        <h1>4<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Terms and definitions</h1>
         <p class="MsoNormal"><a name="_fd16447f-e831-b957-4070-3e82ddcd6f73" id="_fd16447f-e831-b957-4070-3e82ddcd6f73"></a>This document uses the terms defined in <a href="https://portal.ogc.org/public_ogc/directives/directives.php">OGC Policy Directive 49</a>, which is based on the ISO/IEC Directives, Part 2, Rules for the structure and drafting of International Standards. In particular, the word &#x201C;shall&#x201D; (not &#x201C;must&#x201D;) is the verb form used to indicate a requirement to be strictly followed to conform to this document and OGC documents do not use the equivalent phrases in the ISO/IEC Directives, Part 2.</p>
         <p class="MsoNormal"><a name="_316a9967-2d19-a471-57e7-e352a4ce176b" id="_316a9967-2d19-a471-57e7-e352a4ce176b"></a>This document also uses terms defined in the OGC Standard for Modular specifications (<a href="https://portal.opengeospatial.org/files/?artifact_id=34762">OGC 08-131r3</a>), also known as the &#x2018;ModSpec&#x2019;. The definitions of terms such as standard, specification, requirement, and conformance test are provided in the ModSpec.</p>
         <p class="MsoNormal"><a name="_a605e310-fb97-016b-65e8-0d636b9ef70c" id="_a605e310-fb97-016b-65e8-0d636b9ef70c"></a>For the purposes of this document, the following additional terms and definitions apply.</p>
-        <div><a name="_cc1c3716-cbc6-d96e-ec65-acf63b4d5176" id="_cc1c3716-cbc6-d96e-ec65-acf63b4d5176"></a><h2>4.1.<span style="mso-tab-count:1">&#xA0; </span>Terms and definitions</h2>
+        <div><a name="_cc1c3716-cbc6-d96e-ec65-acf63b4d5176" id="_cc1c3716-cbc6-d96e-ec65-acf63b4d5176"></a><h2>4.1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Terms and definitions</h2>
 
-<p class="TermNum" style="text-align:left;"><a name="term-Concept" id="term-Concept"></a>4.1.1.&#xA0;<b>Concept</b></p>
+<p class="TermNum" style="text-align:left;"><a name="term-Concept" id="term-Concept"></a>4.1.1<span class="fmt-clause-delim">.</span>&#xA0;<b>Concept</b></p>
 <p class="MsoNormal"><a name="_95cfdda4-e28e-9844-18a9-5021d576715b" id="_95cfdda4-e28e-9844-18a9-5021d576715b"></a>unit of knowledge created by a unique combination of characteristics (source: ISO 1087&#x2011;1:2000)</p>
 
 
-<p class="TermNum" style="text-align:left;"><a name="term-control-body" id="term-control-body"></a>4.1.2.&#xA0;<b>control body</b></p>
+<p class="TermNum" style="text-align:left;"><a name="term-control-body" id="term-control-body"></a>4.1.2<span class="fmt-clause-delim">.</span>&#xA0;<b>control body</b></p>
 <p class="MsoNormal"><a name="_9462d3c1-f42d-78ec-37b8-ba79762496c1" id="_9462d3c1-f42d-78ec-37b8-ba79762496c1"></a>group of technical experts that makes decisions regarding the content of a register (source: ISO 19135)</p>
 
 
-<p class="TermNum" style="text-align:left;"><a name="term-register" id="term-register"></a>4.1.3.&#xA0;<b>register</b></p>
+<p class="TermNum" style="text-align:left;"><a name="term-register" id="term-register"></a>4.1.3<span class="fmt-clause-delim">.</span>&#xA0;<b>register</b></p>
 <p class="MsoNormal"><a name="_61a67edb-97c7-b3ab-699a-6545ec5d2b8b" id="_61a67edb-97c7-b3ab-699a-6545ec5d2b8b"></a>set of files containing identifiers assigned to items with descriptions of the associated items (source: ISO 19135)</p>
 
 </div>
       </div>
       <div>
         <a name="conventions" id="conventions"></a>
-        <h1>5.<span style="mso-tab-count:1">&#xA0; </span>Conventions</h1>
+        <h1>5<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Conventions</h1>
         <p class="MsoNormal"><a name="_f7738e69-658c-6645-6cad-e1765c1b25ef" id="_f7738e69-658c-6645-6cad-e1765c1b25ef"></a>This document uses the normative terms (SHALL, SHOULD, etc) defined in Subclause 5.3 of [OGC 06-121r3], which is based on the ISO/IEC Directives, Part 2: Rules for the structure and drafting of International Standards. In particular, the word &#x2018;shall&#x2019; (not &#x2018;must&#x2019;) is the verb form used to indicate a requirement to be strictly followed to comply with this specification.</p>
         <p class="MsoNormal"><a name="_68b41325-c12b-387c-e556-bce7ec76325d" id="_68b41325-c12b-387c-e556-bce7ec76325d"></a>Name production rules in this document are expressed using ABNF (IETF RFC 5324).</p>
       </div>
       <div>
         <a name="naming_rule" id="naming_rule"></a>
-        <h1>6.<span style="mso-tab-count:1">&#xA0; </span>Naming Rule</h1>
+        <h1>6<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Naming Rule</h1>
         <p class="MsoNormal"><a name="_e2f88925-c57f-8379-1420-93a971691bfc" id="_e2f88925-c57f-8379-1420-93a971691bfc"></a>This section describes the naming rule.</p>
-        <div><a name="_7f91baf2-1171-263b-32fd-3f874cbe161b" id="_7f91baf2-1171-263b-32fd-3f874cbe161b"></a><h2>6.1.<span style="mso-tab-count:1">&#xA0; </span>OGC name schemes</h2>
+        <div><a name="_7f91baf2-1171-263b-32fd-3f874cbe161b" id="_7f91baf2-1171-263b-32fd-3f874cbe161b"></a><h2>6.1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>OGC name schemes</h2>
 
 <p class="MsoNormal"><a name="_79942ed5-f702-d031-4084-987234939417" id="_79942ed5-f702-d031-4084-987234939417"></a>Two URI schemes <a href="https://datatracker.ietf.org/doc/html/rfc3986">IETF RFC 3986</a> are defined by OGC to provide persistent names for resources of interest in geographic information infrastructures. The generic syntax for OGC names is described in <a href="https://docs.opengeospatial.org/pol/09-046r6.html">OGC Naming Authority &#x2013; Procedures</a>.</p>
 
@@ -3056,7 +3145,7 @@ span.AdmittedLabel, span.DeprecatedLabel {
 <p class="Sourcecode"><a name="_84d2f50a-1b4a-490a-c668-6dc081c2061e" id="_84d2f50a-1b4a-490a-c668-6dc081c2061e"></a>&#xA0; segment&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0; = *pchar<br/>&#xA0; segment-nc&#xA0;&#xA0;&#xA0; = *pchar-nc<br/>&#xA0; segment-nz&#xA0;&#xA0;&#xA0; = 1*pchar<br/>&#xA0; segment-nz-nc = 1*pchar-nc<br/>&#xA0; pchar&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0; = unreserved / pct-encoded / sub-delims / ":" / "@"<br/>&#xA0; pchar-nc&#xA0;&#xA0;&#xA0;&#xA0;&#xA0; = unreserved / pct-encoded / sub-delims / "@"<br/>&#xA0; pct-encoded&#xA0;&#xA0; = "%" HEXDIG HEXDIG<br/>&#xA0; unreserved&#xA0;&#xA0;&#xA0; = ALPHA / DIGIT / "-" / "." / "_" / "~"<br/>&#xA0; reserved&#xA0;&#xA0;&#xA0;&#xA0;&#xA0; = gen-delims / sub-delims<br/>&#xA0; gen-delims&#xA0;&#xA0;&#xA0; = ":" / "/" / "?" / "#" / "[" / "]" / "@"<br/>&#xA0; sub-delims&#xA0;&#xA0;&#xA0; = "!" / "$" / "&amp;" / "'" / "(" / ")"<br/>&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0; / "*" / "+" / "," / ";" / "="</p>
 
 </div>
-        <div><a name="_852037f4-d3cd-bef9-f900-aea5fe2d7853" id="_852037f4-d3cd-bef9-f900-aea5fe2d7853"></a><h2>6.2.<span style="mso-tab-count:1">&#xA0; </span>Production rule for definition URIs</h2>
+        <div><a name="_852037f4-d3cd-bef9-f900-aea5fe2d7853" id="_852037f4-d3cd-bef9-f900-aea5fe2d7853"></a><h2>6.2<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Production rule for definition URIs</h2>
 
 <p class="MsoNormal"><a name="_bf05c971-fbb5-4429-7635-28a28552b7c3" id="_bf05c971-fbb5-4429-7635-28a28552b7c3"></a>The basic form for an OGC name that identifies a definition shall be produced using the following rule:</p>
 
@@ -3077,25 +3166,25 @@ span.AdmittedLabel, span.DeprecatedLabel {
 
 <p class="MsoNormal"><a name="_1826e109-c1c0-c021-c3c1-6607c60b861d" id="_1826e109-c1c0-c021-c3c1-6607c60b861d"></a>Note that the register of authorities (<a href="http://www.opengis.net/register/ogc-na/authority">http://www.opengis.net/register/ogc-na/authority</a>) was previously presented as Table 1 in the OGC Best Practice Definition identifier URNs in OGC namespace OGC 07-092r1</p>
 </div>
-        <div><a name="_407d30d2-faf8-84d4-2370-2079b28f9386" id="_407d30d2-faf8-84d4-2370-2079b28f9386"></a><h2>6.3.<span style="mso-tab-count:1">&#xA0; </span>Compact URIs</h2>
+        <div><a name="_407d30d2-faf8-84d4-2370-2079b28f9386" id="_407d30d2-faf8-84d4-2370-2079b28f9386"></a><h2>6.3<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Compact URIs</h2>
 
 <p class="MsoNormal"><a name="_c194aa00-bd13-8d77-8d82-e5f8905b594c" id="_c194aa00-bd13-8d77-8d82-e5f8905b594c"></a>Compact URIs (<a href="https://www.w3.org/TR/curie/#P_curie">CURIEs</a>) are an abbreviation for strings that are intended to represent URIs. Their purpose is to support the definition of scoped names that map to URIs.</p>
 
 <p class="MsoNormal"><a name="_8c89d0e4-a31a-4188-7039-c0add1ee180b" id="_8c89d0e4-a31a-4188-7039-c0add1ee180b"></a>The URI of <b>any</b> definition registered in OGC-NA controlled registers may be represented in shortened form through use of CURIEs.</p>
 
-<div><a name="_4c4b5eac-8766-996d-b467-0368ca5c93ff" id="_4c4b5eac-8766-996d-b467-0368ca5c93ff"></a><h3>6.3.1.<span style="mso-tab-count:1">&#xA0; </span>Register of CURIEs</h3>
+<div><a name="_4c4b5eac-8766-996d-b467-0368ca5c93ff" id="_4c4b5eac-8766-996d-b467-0368ca5c93ff"></a><h3>6.3.1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Register of CURIEs</h3>
 
 <p class="MsoNormal"><a name="_0e488196-e1d7-dc6c-ed08-ce91df12c78d" id="_0e488196-e1d7-dc6c-ed08-ce91df12c78d"></a>The OGC-NA maintains a register of CURIEs at <a href="http://www.opengis.net/def/curie">http://www.opengis.net/def/curie</a>. The register shall be used as a look-up for CURIEs commonly used in OGC Standards.</p>
 
 <p class="MsoNormal"><a name="_ffb2d080-7d66-c8d8-c4fe-21dae7832f9f" id="_ffb2d080-7d66-c8d8-c4fe-21dae7832f9f"></a>CURIEs recorded in the register shall be treated as case sensitive.</p>
 </div>
 
-<div><a name="_d78ec8b9-abc9-9f33-2603-03924d8bb5a6" id="_d78ec8b9-abc9-9f33-2603-03924d8bb5a6"></a><h3>6.3.2.<span style="mso-tab-count:1">&#xA0; </span>Use of Safe CURIEs</h3>
+<div><a name="_d78ec8b9-abc9-9f33-2603-03924d8bb5a6" id="_d78ec8b9-abc9-9f33-2603-03924d8bb5a6"></a><h3>6.3.2<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Use of Safe CURIEs</h3>
 
 <p class="MsoNormal"><a name="_4f2e9d84-2e3f-0794-3d68-d26aedf88a29" id="_4f2e9d84-2e3f-0794-3d68-d26aedf88a29"></a>OGC Standards should only allow <a href="https://www.w3.org/TR/curie/#P_safe_curie">safe CURIEs</a>, unless support for other forms of CURIEs is inherited from another standard (e.g. GeoSPARQL inherits its support of CURIEs from SPARQL). Safe CURIEs are specified in square brackets. For example, the safe CURIE <tt>[EPSG:3857]</tt> may be used in an API request such as : <tt>https://example.org/foo/collections/bar/items?crs=<a><a name="EPSG_3857" id="EPSG_3857"></a></a></tt></p>
 </div>
 
-<div><a name="_dc2d6741-366c-94c3-026f-46f680fd8084" id="_dc2d6741-366c-94c3-026f-46f680fd8084"></a><h3>6.3.3.<span style="mso-tab-count:1">&#xA0; </span>Applying CURIEs to Coordinate Reference Systems</h3>
+<div><a name="_dc2d6741-366c-94c3-026f-46f680fd8084" id="_dc2d6741-366c-94c3-026f-46f680fd8084"></a><h3>6.3.3<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Applying CURIEs to Coordinate Reference Systems</h3>
 
 <p class="MsoNormal"><a name="_e1cea8f7-76cd-e9a5-675e-bed079dc3529" id="_e1cea8f7-76cd-e9a5-675e-bed079dc3529"></a>CURIEs representing a shortened form of the URI of a registered Coordinate Reference System (CRS) may be used as an alternative to the full URI by following the syntax below:</p>
 
@@ -3119,21 +3208,21 @@ span.AdmittedLabel, span.DeprecatedLabel {
       </div>
       <div>
         <a name="name_assignment" id="name_assignment"></a>
-        <h1>7.<span style="mso-tab-count:1">&#xA0; </span>Name Assignment and Resolution</h1>
+        <h1>7<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Name Assignment and Resolution</h1>
         <p class="MsoNormal"><a name="_e1ff9414-9ffe-51e7-43d2-7c0bda9c5da9" id="_e1ff9414-9ffe-51e7-43d2-7c0bda9c5da9"></a>This section describes the name assignment policy.</p>
-        <div><a name="_8123e431-f891-8b5a-7c09-433977f8d794" id="_8123e431-f891-8b5a-7c09-433977f8d794"></a><h2>7.1.<span style="mso-tab-count:1">&#xA0; </span>Definition types</h2>
+        <div><a name="_8123e431-f891-8b5a-7c09-433977f8d794" id="_8123e431-f891-8b5a-7c09-433977f8d794"></a><h2>7.1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Definition types</h2>
 
 <p class="MsoNormal"><a name="_f90a3b1c-aa1d-73bf-dee8-a09c0e52edf1" id="_f90a3b1c-aa1d-73bf-dee8-a09c0e52edf1"></a>The register of definition types <a href="http://www.opengis.net/register/ogc-na/def-type">http://www.opengis.net/register/ogc-na/def-type</a> is controlled by OGC-NA. Changes to this register (additions, deletions, and supersession) shall be initiated by a submission to the OGC Naming Authority <a href="mailto:names@opengeospatial.org">names@opengeospatial.org</a>.</p>
 </div>
-        <div><a name="_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04" id="_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04"></a><h2>7.2.<span style="mso-tab-count:1">&#xA0; </span>Authorities</h2>
+        <div><a name="_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04" id="_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04"></a><h2>7.2<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Authorities</h2>
 
 <p class="MsoNormal"><a name="_3d682db1-7410-bb6a-b883-159eaf4976ab" id="_3d682db1-7410-bb6a-b883-159eaf4976ab"></a>The register of authorities <a href="http://www.opengis.net/register/ogc-na/authority">http://www.opengis.net/register/ogc-na/authority</a> is controlled by OGC-NA. Changes to this register (additions, deletions, and supersession) shall be initiated by a submission to the OGC Naming Authority <a href="mailto:names@opengeospatial.org">names@opengeospatial.org</a>.</p>
 </div>
-        <div><a name="_188c1666-a49c-2612-e6ef-94342ca561db" id="_188c1666-a49c-2612-e6ef-94342ca561db"></a><h2>7.3.<span style="mso-tab-count:1">&#xA0; </span>Names</h2>
+        <div><a name="_188c1666-a49c-2612-e6ef-94342ca561db" id="_188c1666-a49c-2612-e6ef-94342ca561db"></a><h2>7.3<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Names</h2>
 
 <p class="MsoNormal"><a name="_753679e7-e8ae-d2dd-8bd6-909d0f2cfee6" id="_753679e7-e8ae-d2dd-8bd6-909d0f2cfee6"></a>The register of names <a href="http://www.opengis.net/def/">http://www.opengis.net/def/</a> is controlled by OGC-NA. Changes to this register (addition, deletion, and supersession) shall be initiated by a submission to the OGC Naming Authority <a href="mailto:names@opengeospatial.org">names@opengeospatial.org</a>.</p>
 </div>
-        <div><a name="_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a" id="_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a"></a><h2>7.4.<span style="mso-tab-count:1">&#xA0; </span>Names for EPSG definitions</h2>
+        <div><a name="_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a" id="_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a"></a><h2>7.4<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Names for EPSG definitions</h2>
 
 <p class="MsoNormal"><a name="_e20f0415-f057-4e37-5af7-3feaf7eb7da6" id="_e20f0415-f057-4e37-5af7-3feaf7eb7da6"></a>http URI form:</p>
 
@@ -3163,7 +3252,7 @@ span.AdmittedLabel, span.DeprecatedLabel {
 
 <p class="MsoNormal"><a name="_55bcae79-2eb0-1f10-2b89-bb7d8c7931e9" id="_55bcae79-2eb0-1f10-2b89-bb7d8c7931e9"></a>urn:ogc:def:crs:OGC:1.3:CRS84</p>
 </div>
-        <div><a name="_74e07f05-0ec7-0650-39d9-3eb4eeff28d7" id="_74e07f05-0ec7-0650-39d9-3eb4eeff28d7"></a><h2>7.5.<span style="mso-tab-count:1">&#xA0; </span>Description</h2>
+        <div><a name="_74e07f05-0ec7-0650-39d9-3eb4eeff28d7" id="_74e07f05-0ec7-0650-39d9-3eb4eeff28d7"></a><h2>7.5<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Description</h2>
 
 <p class="MsoNormal"><a name="_656a3248-8498-7f38-2a07-c606360d30b9" id="_656a3248-8498-7f38-2a07-c606360d30b9"></a>Each definition shall be described using the Simple Knowledge Organization System (SKOS) vocabulary of the World Wide Web (W3C) consortium. Other vocabularies may also be used <b>in addition</b> to SKOS.</p>
 
@@ -3188,7 +3277,7 @@ span.AdmittedLabel, span.DeprecatedLabel {
 <p class="Sourcecode"><a name="_ae07bde3-7ede-d6eb-0291-85c75eb72856" id="_ae07bde3-7ede-d6eb-0291-85c75eb72856"></a>@prefix dcterms: &lt;http://purl.org/dc/terms/&gt; .<br/>@prefix owl: &lt;http://www.w3.org/2002/07/owl#&gt; .<br/>@prefix policy: &lt;http://www.opengis.net/def/metamodel/ogc-na/&gt; .<br/>@prefix status: &lt;http://www.opengis.net/def/status/&gt; .<br/>@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .<br/>@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .<br/>@prefix skos: &lt;http://www.w3.org/2004/02/skos/core#&gt; .<br/>@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .<br/><br/>&lt;http://www.opengis.net/def/serviceType/ogc/wcs/2.0&gt;<br/>&#xA0; rdf:type skos:Concept ;<br/>&#xA0; dcterms:created&#xA0;&#xA0; "2018-03-13"^^xsd:date ;<br/>&#xA0; dcterms:modified&#xA0; "2018-04-16"^^xsd:date ;<br/>&#xA0; policy:status&#xA0;&#xA0;&#xA0;&#xA0; status:valid ;<br/>&#xA0; skos:broader &lt;http://www.opengis.net/def/serviceType/ogc/wcs&gt;;<br/>&#xA0; rdfs:label "OGC Web Coverage Service 2.0"^^xsd:string ;<br/>&#xA0; rdfs:seeAlso &lt;http://www.opengis.net/spec/wcs/2.0&gt; ;<br/>&#xA0; skos:prefLabel "OGC Web Coverage Service 2.0"@en ;<br/>&#xA0; skos:definition "A Web Coverage Service (WCS) offers multi-dimensional coverage data for access over the Internet" .</p>
 
 </div>
-        <div><a name="_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406" id="_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406"></a><h2>7.6.<span style="mso-tab-count:1">&#xA0; </span>Resolution of the Same Definition to Different Encodings</h2>
+        <div><a name="_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406" id="_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406"></a><h2>7.6<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Resolution of the Same Definition to Different Encodings</h2>
 
 <p class="MsoNormal"><a name="_5062dfc1-583a-0f2e-07a2-3c9aa6a0e83f" id="_5062dfc1-583a-0f2e-07a2-3c9aa6a0e83f"></a>The definition of a resource may be accessed in any number of encodings that are supported by a resolution service or resolver. A resolution service and a client application shall negotiate the encoding format to use through the content negotiation process defined in <a href="http://docs.ogc.org/DRAFTS/19-072.html#rfc7231">IETF RFC 7231</a>. A non-exhaustive list of example encodings relevant to different resources is below:</p>
 
@@ -3200,7 +3289,7 @@ span.AdmittedLabel, span.DeprecatedLabel {
 </p>
 </div>
 </div>
-        <div><a name="_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23" id="_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23"></a><h2>7.7.<span style="mso-tab-count:1">&#xA0; </span>Assigning and Handling Name Aliases</h2>
+        <div><a name="_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23" id="_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23"></a><h2>7.7<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Assigning and Handling Name Aliases</h2>
 
 <p class="MsoNormal"><a name="_303ab40e-5f4e-1ca6-8af9-60ad04267bcb" id="_303ab40e-5f4e-1ca6-8af9-60ad04267bcb"></a>Where the URI of a named resource has an alias, the OGC-NA shall entail copies of all the properties for both forms of URI, and create inverse <a href="https://www.w3.org/TR/owl-ref/#sameAs-def">sameAs</a> relationships. For example, upon registering the resource <tt>example-B</tt> as an alias of <tt>example-A</tt>,</p>
 
@@ -3220,11 +3309,11 @@ span.AdmittedLabel, span.DeprecatedLabel {
         <a name="annex_background" id="annex_background"></a>
         <h1 class="Annex"><b>Annex A</b><br/>(informative)<br/><b>Background</b></h1>
         <p style="display:none;" class="variant-title-toc">Annex A<span style="mso-tab-count:1">&#xA0; </span>Background</p>
-        <div><a name="_3746502c-c629-641f-395b-770661f16f00" id="_3746502c-c629-641f-395b-770661f16f00"></a><h2>A.1.<span style="mso-tab-count:1">&#xA0; </span>Introduction</h2>
+        <div><a name="_3746502c-c629-641f-395b-770661f16f00" id="_3746502c-c629-641f-395b-770661f16f00"></a><h2>A.1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Introduction</h2>
 
 <p class="MsoNormal"><a name="_7019b9e2-2cf8-b074-e431-b1f37212e7b6" id="_7019b9e2-2cf8-b074-e431-b1f37212e7b6"></a>This annex includes useful information from the previous document OGC 07-092r3</p>
 </div>
-        <div><a name="_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f" id="_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f"></a><h2>A.2.<span style="mso-tab-count:1">&#xA0; </span>URNs for Coordinate Reference Systems</h2>
+        <div><a name="_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f" id="_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f"></a><h2>A.2<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>URNs for Coordinate Reference Systems</h2>
 
 <p class="MsoNormal"><a name="_85499cca-885a-94e7-bb1e-a74d50116033" id="_85499cca-885a-94e7-bb1e-a74d50116033"></a>One frequent use of URNs is referencing the CRS for an OGC Web Service input or output; another use is referencing the CRS for a feature geometry or a bounding box. These URNs are used to identify the referenced CRS, not to transfer a definition of that CRS. Most of this material is also applicable to referencing CRS components and Coordinate Operations and their components, often referred to as objects.</p>
 
@@ -3244,13 +3333,13 @@ span.AdmittedLabel, span.DeprecatedLabel {
 
 <p class="MsoNormal"><a name="_bdb4b63b-b9e2-4b85-eab5-be24fd0a536f" id="_bdb4b63b-b9e2-4b85-eab5-be24fd0a536f"></a>Subclause 10.3.2 of the OWS Common specification [OGC 06-121r3] specifies when and how to use URLs to reference a CRS or CRS-related object. Use of URNs is expected to be more common than use of URLs, and specific OWS Implementation Specifications are expected to use many standard URN values.</p>
 </div>
-        <div><a name="_3931b59a-46a6-2149-eca4-cd07115aef7d" id="_3931b59a-46a6-2149-eca4-cd07115aef7d"></a><h2>A.3.<span style="mso-tab-count:1">&#xA0; </span>URNs and URLs</h2>
+        <div><a name="_3931b59a-46a6-2149-eca4-cd07115aef7d" id="_3931b59a-46a6-2149-eca4-cd07115aef7d"></a><h2>A.3<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>URNs and URLs</h2>
 
 <p class="MsoNormal"><a name="_9d98c81a-f217-79c9-ec11-2df6b0715de8" id="_9d98c81a-f217-79c9-ec11-2df6b0715de8"></a>URNs [IETF RFC 2141] are a kind of URI [IETF RFC 2396], and may be used as the value of references where a URI is required. This is often the case in GML-based encodings (e.g., the standard XML attributes xlink:href, xlink:role, xlink:arcrole, srsName, uom, codeSpace) and in OGC Web Services (OWS) operation requests and responses.</p>
 
 <p class="MsoNormal"><a name="_2eca34df-863d-4da6-4b5f-8d0f2ab5a8cb" id="_2eca34df-863d-4da6-4b5f-8d0f2ab5a8cb"></a>A URN serves as a persistent identifier of a resource or concept. A detailed description of the resource may also be available online, with a resource locator (URL) providing an access point. In general, there is no direct mapping or algorithm to obtain a URL for the resource designated by a URN. URNs are intended to be more persistent than URLs, so that they remain valid even if a resource description is relocated. However, a resolution service or resolver is expected to provide a URL corresponding to a URN.</p>
 </div>
-        <div><a name="_92c11b6f-76f1-a9aa-f422-469fde10f1f1" id="_92c11b6f-76f1-a9aa-f422-469fde10f1f1"></a><h2>A.4.<span style="mso-tab-count:1">&#xA0; </span>URN and schema component designators</h2>
+        <div><a name="_92c11b6f-76f1-a9aa-f422-469fde10f1f1" id="_92c11b6f-76f1-a9aa-f422-469fde10f1f1"></a><h2>A.4<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>URN and schema component designators</h2>
 
 <p class="MsoNormal"><a name="_d0db071d-5a0f-61c5-7ebd-cd002d0362d7" id="_d0db071d-5a0f-61c5-7ebd-cd002d0362d7"></a>In a few places in OWS interfaces, an identifier for an XML component is required. In these cases, it is important that the identifier reference the actual schema definition, which may then be used as the template for an OWS request or response.</p>
 
@@ -3376,7 +3465,7 @@ span.AdmittedLabel, span.DeprecatedLabel {
         <br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
       </p>
       <div><h1 class="Section3">Bibliography</h1>
-<p class="Biblio"><a name="OGC_09-046r6" id="OGC_09-046r6"></a>[1]<span style="mso-tab-count:1">&#xA0; </span>Gobe Hobona, Simon Cox, Open Geospatial Consortium: OGC&#xA0;09-046r6, <i>OGC Naming Authority&#x2009;&#x2014;&#x2009;Procedures</i>. Open Geospatial Consortium (2021). <a href="http://www.opengis.net/doc/POL/OGC-NA/1.3">http://www.opengis.net/doc/POL/OGC-NA/1.3</a>.</p><p class="Biblio"><a name="rfc2141" id="rfc2141"></a>[2]<span style="mso-tab-count:1">&#xA0; </span>Moats R, Internet Engineering Task Force: IETF&#xA0;RFC&#xA0;2141, <i>URN Syntax</i>. RFC Publisher (1997). <a href="https://www.rfc-editor.org/info/rfc2141">https://www.rfc-editor.org/info/rfc2141</a>.</p><p class="Biblio"><a name="rfc2616" id="rfc2616"></a>[3]<span style="mso-tab-count:1">&#xA0; </span>Fielding R, Gettys J, Mogul J, Frystyk H, Masinter L, Leach P, Berners-Lee T, Internet Engineering Task Force: IETF&#xA0;RFC&#xA0;2616, <i>Hypertext Transfer Protocol&#x2009;&#x2014;&#x2009;HTTP/1.1</i>. RFC Publisher (1999). <a href="https://www.rfc-editor.org/info/rfc2616">https://www.rfc-editor.org/info/rfc2616</a>.</p><p class="Biblio"><a name="rfc3986" id="rfc3986"></a>[4]<span style="mso-tab-count:1">&#xA0; </span>Berners-Lee T, Fielding R, Masinter L: IETF&#xA0;RFC&#xA0;3986, <i>Uniform Resource Identifier (URI): Generic Syntax</i>. RFC Publisher (2005). <a href="https://www.rfc-editor.org/info/rfc3986">https://www.rfc-editor.org/info/rfc3986</a>.</p><p class="Biblio"><a name="rfc4395" id="rfc4395"></a>[5]<span style="mso-tab-count:1">&#xA0; </span>Hansen T, Hardie T, Masinter L: IETF&#xA0;RFC&#xA0;4395, <i>Guidelines and Registration Procedures for New URI Schemes</i>. RFC Publisher (2006). <a href="https://www.rfc-editor.org/info/rfc4395">https://www.rfc-editor.org/info/rfc4395</a>.</p><p class="Biblio"><a name="rfc5141" id="rfc5141"></a>[6]<span style="mso-tab-count:1">&#xA0; </span>Goodwin J, Apel H: IETF&#xA0;RFC&#xA0;5141, <i>A Uniform Resource Name (URN) Namespace for the International Organization for Standardization (ISO)</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5141">https://www.rfc-editor.org/info/rfc5141</a>.</p><p class="Biblio"><a name="rfc5165" id="rfc5165"></a>[7]<span style="mso-tab-count:1">&#xA0; </span>Reed C: IETF&#xA0;RFC&#xA0;5165, <i>A Uniform Resource Name (URN) Namespace for the Open Geospatial Consortium (OGC)</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5165">https://www.rfc-editor.org/info/rfc5165</a>.</p><p class="Biblio"><a name="rfc5234" id="rfc5234"></a>[8]<span style="mso-tab-count:1">&#xA0; </span>Overell P: IETF&#xA0;RFC&#xA0;5234, <i>Augmented BNF for Syntax Specifications: ABNF</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5234">https://www.rfc-editor.org/info/rfc5234</a>.</p><p class="Biblio"><a name="ISO1087_1" id="ISO1087_1"></a>[9]<span style="mso-tab-count:1">&#xA0; </span>International Organization for Standardization (committee): ISO&#xA0;1087-1:2000, <i>Terminology work&#x2009;&#x2014;&#x2009;Vocabulary&#x2009;&#x2014;&#x2009;Part 1: Theory and application</i>. International Organization for Standardization, Geneva (2000). <a href="https://www.iso.org/standard/20057.html">https://www.iso.org/standard/20057.html</a>.</p><p class="Biblio"><a name="OGC_14-065" id="OGC_14-065"></a>[10]<span style="mso-tab-count:1">&#xA0; </span>OGC 05-020r25, Technical Committee Policies and Procedures, <a href="http://docs.opengeospatial.org/pol/05-020r25/05-020r25.html">http://docs.opengeospatial.org/pol/05-020r25/05-020r25.html</a> (2017)</p><p class="Biblio"><a name="W3C_CURIEs" id="W3C_CURIEs"></a>[11]<span style="mso-tab-count:1">&#xA0; </span>W3C: W3C&#xA0;curie, <i>CURIE Syntax 1.0</i>. World Wide Web Consortium <a href="https://www.w3.org/TR/curie/">https://www.w3.org/TR/curie/</a>.</p><p class="Biblio"><a name="W3C_SKOS" id="W3C_SKOS"></a>[12]<span style="mso-tab-count:1">&#xA0; </span>W3C: W3C&#xA0;skos-reference, <i>SKOS Simple Knowledge Organization System Reference</i>. World Wide Web Consortium <a href="https://www.w3.org/TR/skos-reference/">https://www.w3.org/TR/skos-reference/</a>.</p><p class="Biblio"><a name="OGCDEF" id="OGCDEF"></a>[13]<span style="mso-tab-count:1">&#xA0; </span>OGC Definitions Server, Available at <a href="http://www.opengis.net/def">http://www.opengis.net/def</a>.</p>
+<p class="Biblio"><a name="OGC_14-065" id="OGC_14-065"></a>[1]<span style="mso-tab-count:1">&#xA0; </span>Carl Reed, Open Geospatial Consortium (OGC): OGC&#xA0;05-020r25, <i>Technical Committee Policies and Procedures</i>. Open Geospatial Consortium (2017). <a href="http://www.opengis.net/doc/tcpnp/25.0">http://www.opengis.net/doc/tcpnp/25.0</a>.</p><p class="Biblio"><a name="OGC_09-046r6" id="OGC_09-046r6"></a>[2]<span style="mso-tab-count:1">&#xA0; </span>Gobe Hobona, Simon Cox, Open Geospatial Consortium (OGC): OGC&#xA0;09-046r6, <i>OGC Naming Authority&#x2009;&#x2014;&#x2009;Procedures</i>. Open Geospatial Consortium (2021). <a href="http://www.opengis.net/doc/POL/OGC-NA/1.3">http://www.opengis.net/doc/POL/OGC-NA/1.3</a>.</p><p class="Biblio"><a name="rfc2141" id="rfc2141"></a>[3]<span style="mso-tab-count:1">&#xA0; </span>R. Moats, Internet Engineering Task Force (IETF): IETF&#xA0;RFC&#xA0;2141 (PROPOSED STANDARD), <i>URN Syntax</i>. RFC Publisher (1997). <a href="https://www.rfc-editor.org/info/rfc2141">https://www.rfc-editor.org/info/rfc2141</a>.</p><p class="Biblio"><a name="rfc2616" id="rfc2616"></a>[4]<span style="mso-tab-count:1">&#xA0; </span>R. Fielding, J. Gettys, J. Mogul, H. Frystyk, L. Masinter, P. Leach, T. Berners-Lee, Internet Engineering Task Force (IETF): IETF&#xA0;RFC&#xA0;2616 (DRAFT STANDARD), <i>Hypertext Transfer Protocol&#x2009;&#x2014;&#x2009;HTTP/1.1</i>. RFC Publisher (1999). <a href="https://www.rfc-editor.org/info/rfc2616">https://www.rfc-editor.org/info/rfc2616</a>.</p><p class="Biblio"><a name="rfc3986" id="rfc3986"></a>[5]<span style="mso-tab-count:1">&#xA0; </span>T. Berners-Lee, R. Fielding, L. Masinter: IETF&#xA0;RFC&#xA0;3986 (INTERNET STANDARD), <i>Uniform Resource Identifier (URI): Generic Syntax</i>. RFC Publisher (2005). <a href="https://www.rfc-editor.org/info/rfc3986">https://www.rfc-editor.org/info/rfc3986</a>.</p><p class="Biblio"><a name="rfc4395" id="rfc4395"></a>[6]<span style="mso-tab-count:1">&#xA0; </span>T. Hansen, T. Hardie, L. Masinter: IETF&#xA0;RFC&#xA0;4395 (BEST CURRENT PRACTICE), <i>Guidelines and Registration Procedures for New URI Schemes</i>. RFC Publisher (2006). <a href="https://www.rfc-editor.org/info/rfc4395">https://www.rfc-editor.org/info/rfc4395</a>.</p><p class="Biblio"><a name="rfc5141" id="rfc5141"></a>[7]<span style="mso-tab-count:1">&#xA0; </span>J. Goodwin, H. Apel: IETF&#xA0;RFC&#xA0;5141 (INFORMATIONAL), <i>A Uniform Resource Name (URN) Namespace for the International Organization for Standardization (ISO)</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5141">https://www.rfc-editor.org/info/rfc5141</a>.</p><p class="Biblio"><a name="rfc5165" id="rfc5165"></a>[8]<span style="mso-tab-count:1">&#xA0; </span>C. Reed: IETF&#xA0;RFC&#xA0;5165 (INFORMATIONAL), <i>A Uniform Resource Name (URN) Namespace for the Open Geospatial Consortium (OGC)</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5165">https://www.rfc-editor.org/info/rfc5165</a>.</p><p class="Biblio"><a name="rfc5234" id="rfc5234"></a>[9]<span style="mso-tab-count:1">&#xA0; </span>P. Overell: IETF&#xA0;RFC&#xA0;5234 (INTERNET STANDARD), <i>Augmented BNF for Syntax Specifications: ABNF</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5234">https://www.rfc-editor.org/info/rfc5234</a>.</p><p class="Biblio"><a name="ISO1087_1" id="ISO1087_1"></a>[10]<span style="mso-tab-count:1">&#xA0; </span>International Organization for Standardization (ISO): ISO&#xA0;1087-1:2000, <i>Terminology work&#x2009;&#x2014;&#x2009;Vocabulary&#x2009;&#x2014;&#x2009;Part 1: Theory and application</i>. International Organization for Standardization, Geneva (2000). <a href="https://www.iso.org/standard/20057.html">https://www.iso.org/standard/20057.html</a>.</p><p class="Biblio"><a name="W3C_CURIEs" id="W3C_CURIEs"></a>[11]<span style="mso-tab-count:1">&#xA0; </span>W3C: CURIE Syntax 1.0, <a href="https://www.w3.org/TR/curie">https://www.w3.org/TR/curie</a> (2010)</p><p class="Biblio"><a name="W3C_SKOS" id="W3C_SKOS"></a>[12]<span style="mso-tab-count:1">&#xA0; </span>W3C: SKOS Simple Knowledge Organization System, <a href="https://www.w3.org/TR/skos-reference">https://www.w3.org/TR/skos-reference</a> (2009)</p><p class="Biblio"><a name="OGCDEF" id="OGCDEF"></a>[13]<span style="mso-tab-count:1">&#xA0; </span>OGC Definitions Server, Available at <a href="http://www.opengis.net/def">http://www.opengis.net/def</a>.</p>
 
 
 
@@ -3397,7 +3486,7 @@ span.AdmittedLabel, span.DeprecatedLabel {
 </html>
 
 
-------=_NextPart_03cb5f54.903f.490a
+------=_NextPart_590afefa8f6f8001cd
 Content-ID: <filelist.xml>
 Content-Disposition: inline; filename="filelist.xml"
 Content-Transfer-Encoding: base64
@@ -3409,7 +3498,7 @@ b25Gb3JEZWZpbml0aW9ucy9PR0NOQU5hbWVUeXBlU3BlY2lmaWNhdGlvbkZvckRlZmluaXRpb25z
 L19zaXRlL2RvY3VtZW50cy9kb2N1bWVudC5odG0iLz4gIDxvOkZpbGUgSFJlZj0iZmlsZWxpc3Qu
 eG1sIi8+CiAgPG86RmlsZSBIUmVmPSJoZWFkZXIuaHRtbCIvPgo8L3htbD4K
 
-------=_NextPart_03cb5f54.903f.490a
+------=_NextPart_590afefa8f6f8001cd
 Content-ID: <header.html>
 Content-Disposition: inline; filename="header.html"
 Content-Transfer-Encoding: base64
@@ -3692,4 +3781,4 @@ PCFbZW5kaWZdLS0+PHNwYW4NCmxhbmc9RU4tR0Igc3R5bGU9J2ZvbnQtc2l6ZToxMC4wcHQ7bXNv
 LWJpZGktZm9udC1zaXplOjExLjBwdCc+PG86cD48L286cD48L3NwYW4+PC9wPg0KPC9kaXY+DQoN
 CjwvYm9keT4NCg0KPC9odG1sPg0K
 
-------=_NextPart_03cb5f54.903f.490a--
+------=_NextPart_590afefa8f6f8001cd--

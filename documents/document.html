@@ -64,16 +64,16 @@ article, aside, canvas, details, embed,
 figure, figcaption, footer, header, hgroup,
 menu, nav, output, ruby, section, summary,
 time, mark, audio, video {
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
 }
 
 code, pre, tt, kbd, samp {
-  font-family: "Space Mono",monospace;
+  font-family: "Space Mono", monospace;
   font-variant-ligatures: none;
 }
 
 code *, pre *, tt *, kbd *, samp * {
-  font-family: "Space Mono",monospace !important;
+  font-family: "Space Mono", monospace !important;
   font-variant-ligatures: none;
 }
 
@@ -99,11 +99,11 @@ table {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
 }
 
 .h1, .h2, .h3, .h4, .h5, .h6 {
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
 }
 
 blockquote, q {
@@ -115,7 +115,7 @@ blockquote::before, blockquote::after, q::before, q::after {
 }
 
 .h2Annex {
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
 }
 
 dl {
@@ -132,6 +132,10 @@ dl dd {
   grid-column-start: 2;
 }
 
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
 b, strong {
   font-weight: bold;
 }
@@ -143,6 +147,11 @@ div.document-stage-band, div.document-type-band {
 a.TableFootnoteRef, span.TableFootnoteRef,
 a.FootnoteRef, span.FootnoteRef {
   vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
 }
 
 .addition {
@@ -456,7 +465,7 @@ dfn {
 }
 
 .coverpage-maturity, .coverpage-stage {
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
   font-weight: 400;
   font-size: 1.3em;
   margin: 0 0 2em 0;
@@ -502,7 +511,7 @@ dfn {
 .coverpage-metadata,
 .coverpage-alt-formats {
   font-size: 12px;
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
   margin-left: 1em;
   text-align: left;
 }
@@ -543,13 +552,13 @@ dfn {
 
 .coverpage-title {
   padding-bottom: 0.5em;
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
   font-weight: 100;
   padding-left: 1em;
   padding-right: 1em;
 }
 .coverpage-title span {
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
   font-size: 1.8em;
   line-height: 1;
 }
@@ -607,7 +616,7 @@ dfn {
 }
 
 .coverpage-logo span, .coverpage-tc-name span {
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
   text-transform: none;
   font-weight: 300;
   margin-left: 1em;
@@ -643,7 +652,7 @@ dfn {
 }
 
 .coverpage-stage-block {
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
   font-weight: 600;
   font-size: 1.25em;
   margin: 2em 0em 2em 0em;
@@ -677,7 +686,7 @@ dfn {
   border-radius: 25px;
 }
 .coverpage-warning h1 {
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
   font-weight: 300;
   text-transform: uppercase;
   font-size: 1.2em;
@@ -1084,7 +1093,7 @@ h4, .h4 {
   border-radius: 25px;
 }
 .contact-info p, .contact-info a {
-  font-family: "Space Mono",monospace;
+  font-family: "Space Mono", monospace;
   font-variant-ligatures: none;
   font-weight: 400;
 }
@@ -1235,7 +1244,7 @@ table > caption {
 
 .TermNum, .Terms, .AltTerms {
   color: #00335b;
-  font-family: "Overpass",sans-serif;
+  font-family: "Overpass", sans-serif;
 }
 
 h2.TermNum {
@@ -1300,8 +1309,18 @@ p.Biblio, p.NormRef, div.Biblio, div.NormRef {
   text-align: left;
 }
 
+ul.nobullet > li,
+ol.nobullet > li {
+  list-style: none;
+}
+
+ul.nobullet > li > p:first-child::before,
+ol.nobullet > li::before {
+  content: none !important;
+}
+
 pre, .sourcecode {
-  font-family: "Space Mono",monospace;
+  font-family: "Space Mono", monospace;
   font-variant-ligatures: none;
   background-color: #f7f7f7;
   font-size: 0.8em;
@@ -1310,7 +1329,7 @@ pre, .sourcecode {
   margin: 2em 0 1em 0;
   overflow-y: auto;
   overflow-x: scroll;
-  font-family: "Space Mono",monospace;
+  font-family: "Space Mono", monospace;
   font-variant-ligatures: none;
 }
 
@@ -1466,7 +1485,7 @@ tbody td.recommend p.RecommendationTitle, tbody td.recommend p.RecommendationTit
 }
 
 #myBtn {
-  font-family: "Space Mono",monospace;
+  font-family: "Space Mono", monospace;
   font-variant-ligatures: none;
   display: none;
   position: fixed;
@@ -1609,7 +1628,7 @@ pre.sourcecode .nt {
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
 <style class="anchorjs"></style>
 <meta name="keywords" content="ogcdoc, OGC document, policy, naming authority, definitions" /><meta name="DC.subject" lang="en" content="ogcdoc, OGC document, policy, naming authority, definitions" xml:lang="en" /><meta name="description" content="The mission of the OGC Naming Authority (OGC-NA) is to provide the means through which OGC resources such as OGC documents, namespaces and ontologies can be controlled and managed such that they can provide clear and well-defined names and definitions. In the terminology defined in ISO 19135, OGC-NA is the Control Body for the register of OGC Names. This document specifies a rule for constructing OGC names that may be used for identifying definitions, as well as rules for formally representing the meanings of the definitions." />
-<meta name="DC.description" lang="en" content="The mission of the OGC Naming Authority (OGC-NA) is to provide the means through which OGC resources such as OGC documents, namespaces and ontologies can be controlled and managed such that they can provide clear and well-defined names and definitions. In the terminology defined in ISO 19135, OGC-NA is the Control Body for the register of OGC Names. This document specifies a rule for constructing OGC names that may be used for identifying definitions, as well as rules for formally representing the meanings of the definitions." xml:lang="en" /><meta name="DC.title" lang="en" content="OGC Name Type Specification - definitions - part 1 – basic name" xml:lang="en" /><link rel="profile" href="http://dublincore.org/documents/2008/08/04/dc-html/" />
+<meta name="DC.description" lang="en" content="The mission of the OGC Naming Authority (OGC-NA) is to provide the means through which OGC resources such as OGC documents, namespaces and ontologies can be controlled and managed such that they can provide clear and well-defined names and definitions. In the terminology defined in ISO 19135, OGC-NA is the Control Body for the register of OGC Names. This document specifies a rule for constructing OGC names that may be used for identifying definitions, as well as rules for formally representing the meanings of the definitions." xml:lang="en" /><meta name="DC.title" lang="en" content="OGC Name Type Specification - definitions - part 1 &#x26;#x2013; basic name" xml:lang="en" /><link rel="profile" href="http://dublincore.org/documents/2008/08/04/dc-html/" />
 <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
 <meta name="DC.language" content="en" />
 <meta name="DC.rights" lang="en" content="CC-BY-4.0" xml:lang="en" />
@@ -1690,7 +1709,7 @@ pre.sourcecode .nt {
 
   <div class="authors">
     
-    
+
     
 
     
@@ -1706,6 +1725,8 @@ pre.sourcecode .nt {
       <span class="label">Submission Date: </span> <span class="value">2029-03-28</span>
       <span class="label">Approval Date: </span> <span class="value">2029-05-29</span>
       <span class="label">Publication Date: </span> <span class="value">2029-06-03</span>
+      
+      
       <span class="label">External identifier of this OGC® document: <span class="docnumber value">http://www.opengis.net/doc/POL-NTS/DEF-1/1.3</span></span>
       <span class="label">Internal identifier of this OGC® document: <span class="docnumber value">09-048r6</span></span>
       
@@ -1792,118 +1813,118 @@ pre.sourcecode .nt {
 </div>
 
 <nav>
-  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#_13d7055e-30fc-845a-c60e-8972faf092d9"></a><a class="header" href="#_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></h1><ul><li class="h1"><a href="#_25e34fd5-d649-b291-9c59-a529ab1a94c2">      
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">Contents</a></h1><ul><li class="h1"><a href="#_25e34fd5-d649-b291-9c59-a529ab1a94c2">      
   
-  I.  Abstract
+  I<span class="fmt-clause-delim">.</span>  Abstract
 </a></li>
 <li class="h1"><a href="#_3be6b4ea-2342-78df-d912-def9cc42bd29">      
   
-  II.  Keywords
+  II<span class="fmt-clause-delim">.</span>  Keywords
 </a></li>
 <li class="h1"><a href="#_b4ae0685-ec0f-a8b2-2b70-790430757c77">      
   
-  III.  Preface
+  III<span class="fmt-clause-delim">.</span>  Preface
 </a></li>
 <li class="h1"><a href="#_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b">      
   
-  IV.  Security considerations
+  IV<span class="fmt-clause-delim">.</span>  Security considerations
 </a></li>
 <li class="h1"><a href="#_20cdc9ef-eff8-899b-6a09-43caa91e8f79">      
   
-  V.  Submitting Organizations
+  V<span class="fmt-clause-delim">.</span>  Submitting Organizations
 </a></li>
 <li class="h1"><a href="#_7e1e502b-fd1f-f05e-8588-3004114a45d8">      
   
-  VI.  Submitters
+  VI<span class="fmt-clause-delim">.</span>  Submitters
 </a></li>
 <li class="h1"><a href="#_b52692e9-a023-858a-8c1e-67ec6187c92b">      
   
-  1.  Scope
+  1<span class="fmt-clause-delim">.</span>  Scope
 </a></li>
 <li class="h1"><a href="#Conformance">      
   
-  2.  Conformance
+  2<span class="fmt-clause-delim">.</span>  Conformance
 </a></li>
-<li class="h1"><a href="#_93c1a244-c183-411d-be6f-e5c9b7e86468">      3.  Normative references</a></li>
+<li class="h1"><a href="#_133ecd03-96d2-a73e-f03e-28a731554058">      3<span class="fmt-clause-delim">.</span>  Normative references</a></li>
 <li class="h1"><a href="#_b68dcd45-0d29-c1f6-1727-0ea64c41fdd2">      
   
-  4.  Terms and definitions
+  4<span class="fmt-clause-delim">.</span>  Terms and definitions
 </a></li>
 <li class="h2"><a href="#_cc1c3716-cbc6-d96e-ec65-acf63b4d5176">      
   
-  4.1.  Terms and definitions
+  4.1<span class="fmt-clause-delim">.</span>  Terms and definitions
 </a></li>
 <li class="h1"><a href="#conventions">      
   
-  5.  Conventions
+  5<span class="fmt-clause-delim">.</span>  Conventions
 </a></li>
 <li class="h1"><a href="#naming_rule">      
   
-  6.  Naming Rule
+  6<span class="fmt-clause-delim">.</span>  Naming Rule
 </a></li>
 <li class="h2"><a href="#_7f91baf2-1171-263b-32fd-3f874cbe161b">      
   
-  6.1.  OGC name schemes
+  6.1<span class="fmt-clause-delim">.</span>  OGC name schemes
 </a></li>
 <li class="h2"><a href="#_852037f4-d3cd-bef9-f900-aea5fe2d7853">      
   
-  6.2.  Production rule for definition URIs
+  6.2<span class="fmt-clause-delim">.</span>  Production rule for definition URIs
 </a></li>
 <li class="h2"><a href="#_407d30d2-faf8-84d4-2370-2079b28f9386">      
   
-  6.3.  Compact URIs
+  6.3<span class="fmt-clause-delim">.</span>  Compact URIs
 </a></li>
 <li class="h1"><a href="#name_assignment">      
   
-  7.  Name Assignment and Resolution
+  7<span class="fmt-clause-delim">.</span>  Name Assignment and Resolution
 </a></li>
 <li class="h2"><a href="#_8123e431-f891-8b5a-7c09-433977f8d794">      
   
-  7.1.  Definition types
+  7.1<span class="fmt-clause-delim">.</span>  Definition types
 </a></li>
 <li class="h2"><a href="#_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04">      
   
-  7.2.  Authorities
+  7.2<span class="fmt-clause-delim">.</span>  Authorities
 </a></li>
 <li class="h2"><a href="#_188c1666-a49c-2612-e6ef-94342ca561db">      
   
-  7.3.  Names
+  7.3<span class="fmt-clause-delim">.</span>  Names
 </a></li>
 <li class="h2"><a href="#_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a">      
   
-  7.4.  Names for EPSG definitions
+  7.4<span class="fmt-clause-delim">.</span>  Names for EPSG definitions
 </a></li>
 <li class="h2"><a href="#_74e07f05-0ec7-0650-39d9-3eb4eeff28d7">      
   
-  7.5.  Description
+  7.5<span class="fmt-clause-delim">.</span>  Description
 </a></li>
 <li class="h2"><a href="#_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406">      
   
-  7.6.  Resolution of the Same Definition to Different Encodings
+  7.6<span class="fmt-clause-delim">.</span>  Resolution of the Same Definition to Different Encodings
 </a></li>
 <li class="h2"><a href="#_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23">      
   
-  7.7.  Assigning and Handling Name Aliases
+  7.7<span class="fmt-clause-delim">.</span>  Assigning and Handling Name Aliases
 </a></li>
 <li class="h1"><a href="#annex_background">      Annex A  Background</a></li>
 <li class="h2"><a href="#_3746502c-c629-641f-395b-770661f16f00">      
   
-  A.1.  Introduction
+  A.1<span class="fmt-clause-delim">.</span>  Introduction
 </a></li>
 <li class="h2"><a href="#_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f">      
   
-  A.2.  URNs for Coordinate Reference Systems
+  A.2<span class="fmt-clause-delim">.</span>  URNs for Coordinate Reference Systems
 </a></li>
 <li class="h2"><a href="#_3931b59a-46a6-2149-eca4-cd07115aef7d">      
   
-  A.3.  URNs and URLs
+  A.3<span class="fmt-clause-delim">.</span>  URNs and URLs
 </a></li>
 <li class="h2"><a href="#_92c11b6f-76f1-a9aa-f422-469fde10f1f1">      
   
-  A.4.  URN and schema component designators
+  A.4<span class="fmt-clause-delim">.</span>  URN and schema component designators
 </a></li>
 <li class="h1"><a href="#_0714178c-dde6-07a8-ca8e-c73952e03b3a">      Annex B  Revision History</a></li>
-<li class="h1"><a href="#_432318f7-6920-4b5f-a1a3-5450f21fd8a9">      Bibliography</a></li></ul></div>
+<li class="h1"><a href="#_2039c83c-e41e-d121-bd47-8dfaa6ebfb07">      Bibliography</a></li></ul></div>
 
 </nav>
 
@@ -1918,8 +1939,8 @@ pre.sourcecode .nt {
 <div class="boilerplate-feedback">
 
 </div>
-</div><br /><br /><div id="_25e34fd5-d649-b291-9c59-a529ab1a94c2"><h1 class="AbstractTitle" id="_5c7b02ab-b085-4579-816d-b02c212d64c6"><a class="anchor" href="#_25e34fd5-d649-b291-9c59-a529ab1a94c2"></a><a class="header" href="#_25e34fd5-d649-b291-9c59-a529ab1a94c2">I.  Abstract</a></h1><p id="_e4e3e8d4-3d0d-3604-9f5a-c7669e135e9e">The mission of the OGC Naming Authority (OGC-NA) is to provide the means through which OGC resources such as OGC documents, namespaces and ontologies can be controlled and managed such that they can provide clear and well-defined names and definitions. In the terminology defined in ISO 19135, OGC-NA is the Control Body for the register of OGC Names. This document specifies a rule for constructing OGC names that may be used for identifying definitions, as well as rules for formally representing the meanings of the definitions.</p></div><div class="Section3" id="_3be6b4ea-2342-78df-d912-def9cc42bd29"><h1 class="IntroTitle" id="_bbc8e2ed-1ed6-49a8-bf02-f31e23cc7171"><a class="anchor" href="#_3be6b4ea-2342-78df-d912-def9cc42bd29"></a><a class="header" href="#_3be6b4ea-2342-78df-d912-def9cc42bd29">II.  Keywords</a></h1><p>The following are keywords to be used by search engines and document catalogues.</p><p>ogcdoc, OGC document, policy, naming authority, definitions</p></div><br /><div id="_b4ae0685-ec0f-a8b2-2b70-790430757c77"><h1 class="ForewordTitle" id="_5cae8c77-fb84-4e74-9531-2b04a555b7b2"><a class="anchor" href="#_b4ae0685-ec0f-a8b2-2b70-790430757c77"></a><a class="header" href="#_b4ae0685-ec0f-a8b2-2b70-790430757c77">III.  Preface</a></h1><p id="_71cfbd01-1a98-470f-a176-5de7e109ce64">This document specifies a rule for constructing OGC names that may be used for identifying definitions.</p></div><div class="Section3" id="_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b"><h1 class="IntroTitle" id="_b0c819aa-51b3-4c4b-a126-1b7fa60ecd64"><a class="anchor" href="#_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b"></a><a class="header" href="#_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b">IV.  Security considerations</a></h1><p id="_927733ee-e695-c49f-5120-5f08eaf68e0c">No security considerations have been made for this document.</p></div><div class="Section3" id="_20cdc9ef-eff8-899b-6a09-43caa91e8f79"><h1 class="IntroTitle" id="_7c1e8eda-b73e-408c-a708-9fc49f36bee9"><a class="anchor" href="#_20cdc9ef-eff8-899b-6a09-43caa91e8f79"></a><a class="header" href="#_20cdc9ef-eff8-899b-6a09-43caa91e8f79">V.  Submitting Organizations</a></h1><p>The following organizations submitted this Document to the Open Geospatial Consortium (OGC):</p><div class="ul_wrap"><ul id="_55b1d644-2c90-d993-089f-dfd7964f8727"><li id="_71aeb802-db92-87b3-8b15-2a8baa829f5e">OGC</li>
-<li id="_ca40f3e4-03b5-e45c-b281-80d8736e19c7">CSIRO</li></ul></div></div><div class="Section3" id="_7e1e502b-fd1f-f05e-8588-3004114a45d8"><h1 class="IntroTitle" id="_85d80a70-29f3-4bd3-8211-c11f5ef97124"><a class="anchor" href="#_7e1e502b-fd1f-f05e-8588-3004114a45d8"></a><a class="header" href="#_7e1e502b-fd1f-f05e-8588-3004114a45d8">VI.  Submitters</a></h1><p id="_6e1b734b-e32c-864b-59a1-81792b76695c">All questions regarding this submission should be directed to the editor or the submitters:</p><table id="_4dbdb442-31bb-137d-96ce-71a5c0489d77" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><tbody><tr><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Name</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Affiliation</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Gobe Hobona</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">OGC</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">CSIRO</td></tr></tbody></table></div><div id="_b52692e9-a023-858a-8c1e-67ec6187c92b"><h1 id="_ba93fd20-53df-49c8-a5ac-b913b7d954f2"><a class="anchor" href="#_b52692e9-a023-858a-8c1e-67ec6187c92b"></a><a class="header" href="#_b52692e9-a023-858a-8c1e-67ec6187c92b">1.  Scope</a></h1><p id="_ec749b49-e725-3092-bd2d-f36d26f1401c">An OGC name may be provided for a definition of a type of object broadly classified as a “concept” or system parameter, including:</p><div class="ul_wrap"><ul id="_44c70118-489d-53d4-a33f-40c0b456e8e7"><li id="_eda49ff2-df8d-0896-804b-1c3f92bc0be1"><p id="_101bad15-b271-f860-82bd-8d3d6ef6cf81">Coordinate Reference Systems (CRSs) and related objects.</p>
+</div><br /><br /><div id="_25e34fd5-d649-b291-9c59-a529ab1a94c2"><h1 class="AbstractTitle" id="_46234288-4b77-c740-c77c-e62d2ed66a36"><a class="anchor" href="#_25e34fd5-d649-b291-9c59-a529ab1a94c2"></a><a class="header" href="#_25e34fd5-d649-b291-9c59-a529ab1a94c2">I<span class="fmt-clause-delim">.</span>  Abstract</a></h1><p id="_e4e3e8d4-3d0d-3604-9f5a-c7669e135e9e">The mission of the OGC Naming Authority (OGC-NA) is to provide the means through which OGC resources such as OGC documents, namespaces and ontologies can be controlled and managed such that they can provide clear and well-defined names and definitions. In the terminology defined in ISO 19135, OGC-NA is the Control Body for the register of OGC Names. This document specifies a rule for constructing OGC names that may be used for identifying definitions, as well as rules for formally representing the meanings of the definitions.</p></div><div class="Section3" id="_3be6b4ea-2342-78df-d912-def9cc42bd29"><h1 class="IntroTitle" id="_2840cb60-41e9-fdc5-adae-c1574ecd71e4"><a class="anchor" href="#_3be6b4ea-2342-78df-d912-def9cc42bd29"></a><a class="header" href="#_3be6b4ea-2342-78df-d912-def9cc42bd29">II<span class="fmt-clause-delim">.</span>  Keywords</a></h1><p>The following are keywords to be used by search engines and document catalogues.</p><p>ogcdoc, OGC document, policy, naming authority, definitions</p></div><br /><div id="_b4ae0685-ec0f-a8b2-2b70-790430757c77"><h1 class="ForewordTitle" id="_70645b80-2005-c0ca-241a-9f26afb73661"><a class="anchor" href="#_b4ae0685-ec0f-a8b2-2b70-790430757c77"></a><a class="header" href="#_b4ae0685-ec0f-a8b2-2b70-790430757c77">III<span class="fmt-clause-delim">.</span>  Preface</a></h1><p id="_71cfbd01-1a98-470f-a176-5de7e109ce64">This document specifies a rule for constructing OGC names that may be used for identifying definitions.</p></div><div class="Section3" id="_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b"><h1 class="IntroTitle" id="_da356187-44ae-cb6c-ecba-d4ad7c69ef29"><a class="anchor" href="#_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b"></a><a class="header" href="#_1ee4f5b3-7c6d-4e70-be8d-5f6e15ce4b6b">IV<span class="fmt-clause-delim">.</span>  Security considerations</a></h1><p id="_927733ee-e695-c49f-5120-5f08eaf68e0c">No security considerations have been made for this document.</p></div><div class="Section3" id="_20cdc9ef-eff8-899b-6a09-43caa91e8f79"><h1 class="IntroTitle" id="_e5b1486c-bdb9-c1ab-e8b5-3769bc051b75"><a class="anchor" href="#_20cdc9ef-eff8-899b-6a09-43caa91e8f79"></a><a class="header" href="#_20cdc9ef-eff8-899b-6a09-43caa91e8f79">V<span class="fmt-clause-delim">.</span>  Submitting Organizations</a></h1><p>The following organizations submitted this Document to the Open Geospatial Consortium (OGC):</p><div class="ul_wrap"><ul id="_55b1d644-2c90-d993-089f-dfd7964f8727"><li id="_71aeb802-db92-87b3-8b15-2a8baa829f5e">OGC</li>
+<li id="_ca40f3e4-03b5-e45c-b281-80d8736e19c7">CSIRO</li></ul></div></div><div class="Section3" id="_7e1e502b-fd1f-f05e-8588-3004114a45d8"><h1 class="IntroTitle" id="_d6f4082c-bdcb-7db6-eb9e-5c13ee5d28a4"><a class="anchor" href="#_7e1e502b-fd1f-f05e-8588-3004114a45d8"></a><a class="header" href="#_7e1e502b-fd1f-f05e-8588-3004114a45d8">VI<span class="fmt-clause-delim">.</span>  Submitters</a></h1><p id="_6e1b734b-e32c-864b-59a1-81792b76695c">All questions regarding this submission should be directed to the editor or the submitters:</p><table id="_4dbdb442-31bb-137d-96ce-71a5c0489d77" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><tbody><tr><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Name</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Affiliation</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Gobe Hobona</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">OGC</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">CSIRO</td></tr></tbody></table></div><div id="_b52692e9-a023-858a-8c1e-67ec6187c92b"><h1 id="_b15e721e-e4af-5acd-65c0-228e95d71052"><a class="anchor" href="#_b52692e9-a023-858a-8c1e-67ec6187c92b"></a><a class="header" href="#_b52692e9-a023-858a-8c1e-67ec6187c92b">1<span class="fmt-clause-delim">.</span>  Scope</a></h1><p id="_ec749b49-e725-3092-bd2d-f36d26f1401c">An OGC name may be provided for a definition of a type of object broadly classified as a “concept” or system parameter, including:</p><div class="ul_wrap"><ul id="_44c70118-489d-53d4-a33f-40c0b456e8e7"><li id="_eda49ff2-df8d-0896-804b-1c3f92bc0be1"><p id="_101bad15-b271-f860-82bd-8d3d6ef6cf81">Coordinate Reference Systems (CRSs) and related objects.</p>
 </li>
 <li id="_a5c0ee60-4771-c7ac-184c-a7459d53438a"><p id="_3261d7f2-98c3-e05a-5a44-023635a0df1a">Data types</p>
 </li>
@@ -1931,30 +1952,30 @@ pre.sourcecode .nt {
 </li>
 <li id="_f4f384d1-fadd-4466-8e23-86c436c64d92"><p id="_6e499cea-34ca-a6e1-7c74-04ecef900203">Units of measure</p>
 </li>
-</ul></div><p id="_cb58fd62-9255-dbbf-ca9f-fd32b63fd3ac">The precise scope of definitions that may be identified with OGC Names is provided by the set of items in the register at <a href="http://www.opengis.net/register/ogc-na/def-type">http://www.opengis.net/register/ogc-na/def-type</a></p><p id="_0b973bce-a8e6-e6c7-4733-d3126c8f57e4">Note that “Definitions” may be contrasted with “instances”, which shall use names constructed following rules provided in other OGC Name Type Specifications.</p></div><div id="Conformance"><h1 id="_96d4b5c3-f01e-4d07-9286-93491d8b7568"><a class="anchor" href="#Conformance"></a><a class="header" href="#Conformance">2.  Conformance</a></h1><p id="_515c318b-4bf0-d77e-93c0-f04a996467fc">This policy defines part 1 of the OGC name-type specification for definitions.</p><p id="_dd2c6767-74be-273d-487b-eb186185852a">Conformance with this policy shall be checked using the naming rule and naming assignment policy defined in this document.</p></div><div><h1 id="_93c1a244-c183-411d-be6f-e5c9b7e86468">3.  Normative references</h1>
+</ul></div><p id="_cb58fd62-9255-dbbf-ca9f-fd32b63fd3ac">The precise scope of definitions that may be identified with OGC Names is provided by the set of items in the register at <a href="http://www.opengis.net/register/ogc-na/def-type">http://www.opengis.net/register/ogc-na/def-type</a></p><p id="_0b973bce-a8e6-e6c7-4733-d3126c8f57e4">Note that “Definitions” may be contrasted with “instances”, which shall use names constructed following rules provided in other OGC Name Type Specifications.</p></div><div id="Conformance"><h1 id="_d14bd54b-1640-669e-e589-d71f906a096a"><a class="anchor" href="#Conformance"></a><a class="header" href="#Conformance">2<span class="fmt-clause-delim">.</span>  Conformance</a></h1><p id="_515c318b-4bf0-d77e-93c0-f04a996467fc">This policy defines part 1 of the OGC name-type specification for definitions.</p><p id="_dd2c6767-74be-273d-487b-eb186185852a">Conformance with this policy shall be checked using the naming rule and naming assignment policy defined in this document.</p></div><div><h1 id="_133ecd03-96d2-a73e-f03e-28a731554058">3<span class="fmt-clause-delim">.</span>  Normative references</h1>
 <p id="_49996d2b-65c1-916b-9bbf-42b933aa0025">The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</p>
-<p id="OGC_08-131r3" class="NormRef">Policy SWG, Open Geospatial Consortium: OGC 08-131r3, <i>The Specification Model — Standard for Modular specifications</i>. Open Geospatial Consortium (2009). <a href="https://docs.ogc.org/pol/08-131r3/08-131r3/pdf">https://docs.ogc.org/pol/08-131r3/08-131r3/pdf</a>.</p>
-<p id="OGC_06-121r9" class="NormRef">Arliss Whiteside, Jim Greenwood, Open Geospatial Consortium: OGC 06-121r9, <i>OGC Web Service Common Implementation Specification</i>. Open Geospatial Consortium (2010). <a href="https://docs.ogc.org/is/06-121r9/06-121r9/pdf">https://docs.ogc.org/is/06-121r9/06-121r9/pdf</a>.</p>
-</div><div id="_b68dcd45-0d29-c1f6-1727-0ea64c41fdd2"><h1 id="_424c0d68-2544-46fe-ac87-54d21d3800c8"><a class="anchor" href="#_b68dcd45-0d29-c1f6-1727-0ea64c41fdd2"></a><a class="header" href="#_b68dcd45-0d29-c1f6-1727-0ea64c41fdd2">4.  Terms and definitions</a></h1><p id="_fd16447f-e831-b957-4070-3e82ddcd6f73">This document uses the terms defined in <a href="https://portal.ogc.org/public_ogc/directives/directives.php">OGC Policy Directive 49</a>, which is based on the ISO/IEC Directives, Part 2, Rules for the structure and drafting of International Standards. In particular, the word “shall” (not “must”) is the verb form used to indicate a requirement to be strictly followed to conform to this document and OGC documents do not use the equivalent phrases in the ISO/IEC Directives, Part 2.</p><p id="_316a9967-2d19-a471-57e7-e352a4ce176b">This document also uses terms defined in the OGC Standard for Modular specifications (<a href="https://portal.opengeospatial.org/files/?artifact_id=34762">OGC 08-131r3</a>), also known as the ‘ModSpec’. The definitions of terms such as standard, specification, requirement, and conformance test are provided in the ModSpec.</p><p id="_a605e310-fb97-016b-65e8-0d636b9ef70c">For the purposes of this document, the following additional terms and definitions apply.</p><div id="_cc1c3716-cbc6-d96e-ec65-acf63b4d5176"><h2 id="_5e2cee19-f3b2-4eae-9515-392ece93bbdc"><a class="anchor" href="#_cc1c3716-cbc6-d96e-ec65-acf63b4d5176"></a><a class="header" href="#_cc1c3716-cbc6-d96e-ec65-acf63b4d5176">4.1.  Terms and definitions</a></h2>
+<p id="OGC_08-131r3" class="NormRef">Policy SWG, Open Geospatial Consortium (OGC): OGC 08-131r3, <i>The Specification Model — Standard for Modular specifications</i>. Open Geospatial Consortium (2009). <a href="https://docs.ogc.org/pol/08-131r3/08-131r3/pdf">https://docs.ogc.org/pol/08-131r3/08-131r3/pdf</a>.</p>
+<p id="OGC_06-121r9" class="NormRef">Arliss Whiteside, Jim Greenwood, Open Geospatial Consortium (OGC): OGC 06-121r9, <i>OGC Web Service Common Implementation Specification</i>. Open Geospatial Consortium (2010). <a href="https://docs.ogc.org/is/06-121r9/06-121r9/pdf">https://docs.ogc.org/is/06-121r9/06-121r9/pdf</a>.</p>
+</div><div id="_b68dcd45-0d29-c1f6-1727-0ea64c41fdd2"><h1 id="_ffacaff6-bde7-eb8e-7053-1d47ccbc15a9"><a class="anchor" href="#_b68dcd45-0d29-c1f6-1727-0ea64c41fdd2"></a><a class="header" href="#_b68dcd45-0d29-c1f6-1727-0ea64c41fdd2">4<span class="fmt-clause-delim">.</span>  Terms and definitions</a></h1><p id="_fd16447f-e831-b957-4070-3e82ddcd6f73">This document uses the terms defined in <a href="https://portal.ogc.org/public_ogc/directives/directives.php">OGC Policy Directive 49</a>, which is based on the ISO/IEC Directives, Part 2, Rules for the structure and drafting of International Standards. In particular, the word “shall” (not “must”) is the verb form used to indicate a requirement to be strictly followed to conform to this document and OGC documents do not use the equivalent phrases in the ISO/IEC Directives, Part 2.</p><p id="_316a9967-2d19-a471-57e7-e352a4ce176b">This document also uses terms defined in the OGC Standard for Modular specifications (<a href="https://portal.opengeospatial.org/files/?artifact_id=34762">OGC 08-131r3</a>), also known as the ‘ModSpec’. The definitions of terms such as standard, specification, requirement, and conformance test are provided in the ModSpec.</p><p id="_a605e310-fb97-016b-65e8-0d636b9ef70c">For the purposes of this document, the following additional terms and definitions apply.</p><div id="_cc1c3716-cbc6-d96e-ec65-acf63b4d5176"><h2 id="_88cb27ab-91a2-256c-fc39-8b9eb2aac241"><a class="anchor" href="#_cc1c3716-cbc6-d96e-ec65-acf63b4d5176"></a><a class="header" href="#_cc1c3716-cbc6-d96e-ec65-acf63b4d5176">4.1<span class="fmt-clause-delim">.</span>  Terms and definitions</a></h2>
 
-<div id="term-Concept"><h3 class="TermNum" style="text-align:left;" id="_81a04172-7c01-4939-93c1-9be126ee0d66"><a class="anchor" href="#term-Concept"></a><a class="header" href="#term-Concept">4.1.1. <b>
+<div id="term-Concept"><h3 class="TermNum" style="text-align:left;" id="_b017e4d7-688e-266c-0cda-44acae1f7c4e"><a class="anchor" href="#term-Concept"></a><a class="header" href="#term-Concept">4.1.1<span class="fmt-clause-delim">.</span> <b>
   <dfn>Concept</dfn>
 </b></a></h3></div>
 <p id="_95cfdda4-e28e-9844-18a9-5021d576715b">unit of knowledge created by a unique combination of characteristics (source: ISO 1087‑1:2000)</p>
 
 
-<div id="term-control-body"><h3 class="TermNum" style="text-align:left;" id="_99c3786f-af0e-4240-9a6d-6e8875bf065a"><a class="anchor" href="#term-control-body"></a><a class="header" href="#term-control-body">4.1.2. <b>
+<div id="term-control-body"><h3 class="TermNum" style="text-align:left;" id="_6d7be75a-e6e3-602f-6541-e9396d0e7bcf"><a class="anchor" href="#term-control-body"></a><a class="header" href="#term-control-body">4.1.2<span class="fmt-clause-delim">.</span> <b>
   <dfn>control body</dfn>
 </b></a></h3></div>
 <p id="_9462d3c1-f42d-78ec-37b8-ba79762496c1">group of technical experts that makes decisions regarding the content of a register (source: ISO 19135)</p>
 
 
-<div id="term-register"><h3 class="TermNum" style="text-align:left;" id="_3a08720a-2534-4fe8-8784-003dc10f9976"><a class="anchor" href="#term-register"></a><a class="header" href="#term-register">4.1.3. <b>
+<div id="term-register"><h3 class="TermNum" style="text-align:left;" id="_13c1f776-6b36-fd4a-25b3-6502d71f509b"><a class="anchor" href="#term-register"></a><a class="header" href="#term-register">4.1.3<span class="fmt-clause-delim">.</span> <b>
   <dfn>register</dfn>
 </b></a></h3></div>
 <p id="_61a67edb-97c7-b3ab-699a-6545ec5d2b8b">set of files containing identifiers assigned to items with descriptions of the associated items (source: ISO 19135)</p>
 
-</div></div><div id="conventions"><h1 id="_43b3d69b-db79-4586-967d-1655ea8979e0"><a class="anchor" href="#conventions"></a><a class="header" href="#conventions">5.  Conventions</a></h1><p id="_f7738e69-658c-6645-6cad-e1765c1b25ef">This document uses the normative terms (SHALL, SHOULD, etc) defined in Subclause 5.3 of [OGC 06-121r3], which is based on the ISO/IEC Directives, Part 2: Rules for the structure and drafting of International Standards. In particular, the word ‘shall’ (not ‘must’) is the verb form used to indicate a requirement to be strictly followed to comply with this specification.</p><p id="_68b41325-c12b-387c-e556-bce7ec76325d">Name production rules in this document are expressed using ABNF (IETF RFC 5324).</p></div><div id="naming_rule"><h1 id="_8acf94d1-289b-4444-bad4-1941675d93ad"><a class="anchor" href="#naming_rule"></a><a class="header" href="#naming_rule">6.  Naming Rule</a></h1><p id="_e2f88925-c57f-8379-1420-93a971691bfc">This section describes the naming rule.</p><div id="_7f91baf2-1171-263b-32fd-3f874cbe161b"><h2 id="_07e2c68f-6a36-4f66-af4c-8d4b6f035f07"><a class="anchor" href="#_7f91baf2-1171-263b-32fd-3f874cbe161b"></a><a class="header" href="#_7f91baf2-1171-263b-32fd-3f874cbe161b">6.1.  OGC name schemes</a></h2>
+</div></div><div id="conventions"><h1 id="_bdcb41df-4ac0-f2aa-8faa-18b42eacf6f1"><a class="anchor" href="#conventions"></a><a class="header" href="#conventions">5<span class="fmt-clause-delim">.</span>  Conventions</a></h1><p id="_f7738e69-658c-6645-6cad-e1765c1b25ef">This document uses the normative terms (SHALL, SHOULD, etc) defined in Subclause 5.3 of [OGC 06-121r3], which is based on the ISO/IEC Directives, Part 2: Rules for the structure and drafting of International Standards. In particular, the word ‘shall’ (not ‘must’) is the verb form used to indicate a requirement to be strictly followed to comply with this specification.</p><p id="_68b41325-c12b-387c-e556-bce7ec76325d">Name production rules in this document are expressed using ABNF (IETF RFC 5324).</p></div><div id="naming_rule"><h1 id="_fe4509f2-0f3e-c7c5-8165-61767f21bdbb"><a class="anchor" href="#naming_rule"></a><a class="header" href="#naming_rule">6<span class="fmt-clause-delim">.</span>  Naming Rule</a></h1><p id="_e2f88925-c57f-8379-1420-93a971691bfc">This section describes the naming rule.</p><div id="_7f91baf2-1171-263b-32fd-3f874cbe161b"><h2 id="_f5b86f31-049a-d0ca-e651-7d91e8ec7119"><a class="anchor" href="#_7f91baf2-1171-263b-32fd-3f874cbe161b"></a><a class="header" href="#_7f91baf2-1171-263b-32fd-3f874cbe161b">6.1<span class="fmt-clause-delim">.</span>  OGC name schemes</a></h2>
 
 <p id="_79942ed5-f702-d031-4084-987234939417">Two URI schemes <a href="https://datatracker.ietf.org/doc/html/rfc3986">IETF RFC 3986</a> are defined by OGC to provide persistent names for resources of interest in geographic information infrastructures. The generic syntax for OGC names is described in <a href="https://docs.opengeospatial.org/pol/09-046r6.html">OGC Naming Authority – Procedures</a>.</p>
 
@@ -1972,7 +1993,7 @@ pre.sourcecode .nt {
 
 <details open="open"><figure id="_84d2f50a-1b4a-490a-c668-6dc081c2061e" class="sourcecode" spellcheck="false" translation="no"><pre>  segment       = *pchar<br />  segment-nc    = *pchar-nc<br />  segment-nz    = 1*pchar<br />  segment-nz-nc = 1*pchar-nc<br />  pchar         = unreserved / pct-encoded / sub-delims / ":" / "@"<br />  pchar-nc      = unreserved / pct-encoded / sub-delims / "@"<br />  pct-encoded   = "%" HEXDIG HEXDIG<br />  unreserved    = ALPHA / DIGIT / "-" / "." / "_" / "~"<br />  reserved      = gen-delims / sub-delims<br />  gen-delims    = ":" / "/" / "?" / "#" / "[" / "]" / "@"<br />  sub-delims    = "!" / "$" / "&#x26;" / "'" / "(" / ")"<br />                  / "*" / "+" / "," / ";" / "="</pre></figure></details>
 
-</div><div id="_852037f4-d3cd-bef9-f900-aea5fe2d7853"><h2 id="_63fc1697-adc9-4c61-8662-4de36b4e045c"><a class="anchor" href="#_852037f4-d3cd-bef9-f900-aea5fe2d7853"></a><a class="header" href="#_852037f4-d3cd-bef9-f900-aea5fe2d7853">6.2.  Production rule for definition URIs</a></h2>
+</div><div id="_852037f4-d3cd-bef9-f900-aea5fe2d7853"><h2 id="_82065ebf-b850-858a-0896-62ae8048cf67"><a class="anchor" href="#_852037f4-d3cd-bef9-f900-aea5fe2d7853"></a><a class="header" href="#_852037f4-d3cd-bef9-f900-aea5fe2d7853">6.2<span class="fmt-clause-delim">.</span>  Production rule for definition URIs</a></h2>
 
 <p id="_bf05c971-fbb5-4429-7635-28a28552b7c3">The basic form for an OGC name that identifies a definition shall be produced using the following rule:</p>
 
@@ -1992,25 +2013,25 @@ pre.sourcecode .nt {
 <p id="_3fcab615-98f7-c90e-4c70-b16fc1fc7cd5">Note that the register of definition types (<a href="http://www.opengis.net/register/ogc-na/def-type">http://www.opengis.net/register/ogc-na/def-type</a>) was previously presented as Table 2 in the OGC Best Practice Definition identifier URNs in OGC namespace OGC 07-092r1.</p>
 
 <p id="_1826e109-c1c0-c021-c3c1-6607c60b861d">Note that the register of authorities (<a href="http://www.opengis.net/register/ogc-na/authority">http://www.opengis.net/register/ogc-na/authority</a>) was previously presented as Table 1 in the OGC Best Practice Definition identifier URNs in OGC namespace OGC 07-092r1</p>
-</div><div id="_407d30d2-faf8-84d4-2370-2079b28f9386"><h2 id="_d79eddc0-bfa2-4450-a8db-cdecf49e2a21"><a class="anchor" href="#_407d30d2-faf8-84d4-2370-2079b28f9386"></a><a class="header" href="#_407d30d2-faf8-84d4-2370-2079b28f9386">6.3.  Compact URIs</a></h2>
+</div><div id="_407d30d2-faf8-84d4-2370-2079b28f9386"><h2 id="_af597c05-1704-34fa-a6bd-1aa44fbf02de"><a class="anchor" href="#_407d30d2-faf8-84d4-2370-2079b28f9386"></a><a class="header" href="#_407d30d2-faf8-84d4-2370-2079b28f9386">6.3<span class="fmt-clause-delim">.</span>  Compact URIs</a></h2>
 
 <p id="_c194aa00-bd13-8d77-8d82-e5f8905b594c">Compact URIs (<a href="https://www.w3.org/TR/curie/#P_curie">CURIEs</a>) are an abbreviation for strings that are intended to represent URIs. Their purpose is to support the definition of scoped names that map to URIs.</p>
 
 <p id="_8c89d0e4-a31a-4188-7039-c0add1ee180b">The URI of <b>any</b> definition registered in OGC-NA controlled registers may be represented in shortened form through use of CURIEs.</p>
 
-<div id="_4c4b5eac-8766-996d-b467-0368ca5c93ff"><h3><a class="anchor" href="#_4c4b5eac-8766-996d-b467-0368ca5c93ff"></a><a class="header" href="#_4c4b5eac-8766-996d-b467-0368ca5c93ff">6.3.1.  Register of CURIEs</a></h3>
+<div id="_4c4b5eac-8766-996d-b467-0368ca5c93ff"><h3><a class="anchor" href="#_4c4b5eac-8766-996d-b467-0368ca5c93ff"></a><a class="header" href="#_4c4b5eac-8766-996d-b467-0368ca5c93ff">6.3.1<span class="fmt-clause-delim">.</span>  Register of CURIEs</a></h3>
 
 <p id="_0e488196-e1d7-dc6c-ed08-ce91df12c78d">The OGC-NA maintains a register of CURIEs at <a href="http://www.opengis.net/def/curie">http://www.opengis.net/def/curie</a>. The register shall be used as a look-up for CURIEs commonly used in OGC Standards.</p>
 
 <p id="_ffb2d080-7d66-c8d8-c4fe-21dae7832f9f">CURIEs recorded in the register shall be treated as case sensitive.</p>
 </div>
 
-<div id="_d78ec8b9-abc9-9f33-2603-03924d8bb5a6"><h3><a class="anchor" href="#_d78ec8b9-abc9-9f33-2603-03924d8bb5a6"></a><a class="header" href="#_d78ec8b9-abc9-9f33-2603-03924d8bb5a6">6.3.2.  Use of Safe CURIEs</a></h3>
+<div id="_d78ec8b9-abc9-9f33-2603-03924d8bb5a6"><h3><a class="anchor" href="#_d78ec8b9-abc9-9f33-2603-03924d8bb5a6"></a><a class="header" href="#_d78ec8b9-abc9-9f33-2603-03924d8bb5a6">6.3.2<span class="fmt-clause-delim">.</span>  Use of Safe CURIEs</a></h3>
 
 <p id="_4f2e9d84-2e3f-0794-3d68-d26aedf88a29">OGC Standards should only allow <a href="https://www.w3.org/TR/curie/#P_safe_curie">safe CURIEs</a>, unless support for other forms of CURIEs is inherited from another standard (e.g. GeoSPARQL inherits its support of CURIEs from SPARQL). Safe CURIEs are specified in square brackets. For example, the safe CURIE <tt>[EPSG:3857]</tt> may be used in an API request such as : <tt>https://example.org/foo/collections/bar/items?crs=<a id="EPSG_3857"></a></tt></p>
 </div>
 
-<div id="_dc2d6741-366c-94c3-026f-46f680fd8084"><h3><a class="anchor" href="#_dc2d6741-366c-94c3-026f-46f680fd8084"></a><a class="header" href="#_dc2d6741-366c-94c3-026f-46f680fd8084">6.3.3.  Applying CURIEs to Coordinate Reference Systems</a></h3>
+<div id="_dc2d6741-366c-94c3-026f-46f680fd8084"><h3><a class="anchor" href="#_dc2d6741-366c-94c3-026f-46f680fd8084"></a><a class="header" href="#_dc2d6741-366c-94c3-026f-46f680fd8084">6.3.3<span class="fmt-clause-delim">.</span>  Applying CURIEs to Coordinate Reference Systems</a></h3>
 
 <p id="_e1cea8f7-76cd-e9a5-675e-bed079dc3529">CURIEs representing a shortened form of the URI of a registered Coordinate Reference System (CRS) may be used as an alternative to the full URI by following the syntax below:</p>
 
@@ -2030,16 +2051,16 @@ pre.sourcecode .nt {
 
 <p id="_87c38bfb-063a-5436-ea6d-0e1d742a0145">Therefore “EPSG” as a prefix shall expand to <tt><a href="http://www.opengis.net/def/crs/EPSG/0/">http://www.opengis.net/def/crs/EPSG/0/</a></tt>.</p>
 </div>
-</div></div><div id="name_assignment"><h1 id="_29dc3055-1116-4484-a977-0acb88dec800"><a class="anchor" href="#name_assignment"></a><a class="header" href="#name_assignment">7.  Name Assignment and Resolution</a></h1><p id="_e1ff9414-9ffe-51e7-43d2-7c0bda9c5da9">This section describes the name assignment policy.</p><div id="_8123e431-f891-8b5a-7c09-433977f8d794"><h2 id="_da5315fd-023d-423d-93b7-b830f43a9c86"><a class="anchor" href="#_8123e431-f891-8b5a-7c09-433977f8d794"></a><a class="header" href="#_8123e431-f891-8b5a-7c09-433977f8d794">7.1.  Definition types</a></h2>
+</div></div><div id="name_assignment"><h1 id="_774db187-103d-95ef-8a91-56e90804b952"><a class="anchor" href="#name_assignment"></a><a class="header" href="#name_assignment">7<span class="fmt-clause-delim">.</span>  Name Assignment and Resolution</a></h1><p id="_e1ff9414-9ffe-51e7-43d2-7c0bda9c5da9">This section describes the name assignment policy.</p><div id="_8123e431-f891-8b5a-7c09-433977f8d794"><h2 id="_70ef851c-9f23-9d01-7d1a-f9d7b370ae78"><a class="anchor" href="#_8123e431-f891-8b5a-7c09-433977f8d794"></a><a class="header" href="#_8123e431-f891-8b5a-7c09-433977f8d794">7.1<span class="fmt-clause-delim">.</span>  Definition types</a></h2>
 
 <p id="_f90a3b1c-aa1d-73bf-dee8-a09c0e52edf1">The register of definition types <a href="http://www.opengis.net/register/ogc-na/def-type">http://www.opengis.net/register/ogc-na/def-type</a> is controlled by OGC-NA. Changes to this register (additions, deletions, and supersession) shall be initiated by a submission to the OGC Naming Authority <a href="mailto:names@opengeospatial.org">names@opengeospatial.org</a>.</p>
-</div><div id="_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04"><h2 id="_675d6b08-82b0-41c1-a6b0-956fd12e5660"><a class="anchor" href="#_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04"></a><a class="header" href="#_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04">7.2.  Authorities</a></h2>
+</div><div id="_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04"><h2 id="_c08a13d9-02ba-1dbf-c8b9-a41979631b9d"><a class="anchor" href="#_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04"></a><a class="header" href="#_20b3c2a7-4074-0ba7-a24e-d6a9bb363c04">7.2<span class="fmt-clause-delim">.</span>  Authorities</a></h2>
 
 <p id="_3d682db1-7410-bb6a-b883-159eaf4976ab">The register of authorities <a href="http://www.opengis.net/register/ogc-na/authority">http://www.opengis.net/register/ogc-na/authority</a> is controlled by OGC-NA. Changes to this register (additions, deletions, and supersession) shall be initiated by a submission to the OGC Naming Authority <a href="mailto:names@opengeospatial.org">names@opengeospatial.org</a>.</p>
-</div><div id="_188c1666-a49c-2612-e6ef-94342ca561db"><h2 id="_59e5af9d-0ee7-4108-88d1-a54dfdb1423f"><a class="anchor" href="#_188c1666-a49c-2612-e6ef-94342ca561db"></a><a class="header" href="#_188c1666-a49c-2612-e6ef-94342ca561db">7.3.  Names</a></h2>
+</div><div id="_188c1666-a49c-2612-e6ef-94342ca561db"><h2 id="_65017a1e-64c2-43b2-9589-f94ee6bb3685"><a class="anchor" href="#_188c1666-a49c-2612-e6ef-94342ca561db"></a><a class="header" href="#_188c1666-a49c-2612-e6ef-94342ca561db">7.3<span class="fmt-clause-delim">.</span>  Names</a></h2>
 
 <p id="_753679e7-e8ae-d2dd-8bd6-909d0f2cfee6">The register of names <a href="http://www.opengis.net/def/">http://www.opengis.net/def/</a> is controlled by OGC-NA. Changes to this register (addition, deletion, and supersession) shall be initiated by a submission to the OGC Naming Authority <a href="mailto:names@opengeospatial.org">names@opengeospatial.org</a>.</p>
-</div><div id="_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a"><h2 id="_f57bab39-b217-4477-b4dc-8d2f93fc3e40"><a class="anchor" href="#_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a"></a><a class="header" href="#_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a">7.4.  Names for EPSG definitions</a></h2>
+</div><div id="_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a"><h2 id="_46e60188-5f7f-97a1-ae09-2539e963bd72"><a class="anchor" href="#_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a"></a><a class="header" href="#_9914000c-5d1c-68cf-ebf3-1a9d08f6b80a">7.4<span class="fmt-clause-delim">.</span>  Names for EPSG definitions</a></h2>
 
 <p id="_e20f0415-f057-4e37-5af7-3feaf7eb7da6">http URI form:</p>
 
@@ -2068,7 +2089,7 @@ pre.sourcecode .nt {
 <p id="_7fa1cfdb-29bf-d256-d85c-7c5b41d219bf">Example 4 The URN value for the “WGS 84 longitude-latitude” CRS specified in Subclause B.3 of WMS 1.3 (previously referenced as “CRS:84”) is:</p>
 
 <p id="_55bcae79-2eb0-1f10-2b89-bb7d8c7931e9">urn:ogc:def:crs:OGC:1.3:CRS84</p>
-</div><div id="_74e07f05-0ec7-0650-39d9-3eb4eeff28d7"><h2 id="_ada49ad6-d83f-4009-a1b4-83fe69e00f9b"><a class="anchor" href="#_74e07f05-0ec7-0650-39d9-3eb4eeff28d7"></a><a class="header" href="#_74e07f05-0ec7-0650-39d9-3eb4eeff28d7">7.5.  Description</a></h2>
+</div><div id="_74e07f05-0ec7-0650-39d9-3eb4eeff28d7"><h2 id="_a857e8a4-585c-3774-5b27-99574f603733"><a class="anchor" href="#_74e07f05-0ec7-0650-39d9-3eb4eeff28d7"></a><a class="header" href="#_74e07f05-0ec7-0650-39d9-3eb4eeff28d7">7.5<span class="fmt-clause-delim">.</span>  Description</a></h2>
 
 <p id="_656a3248-8498-7f38-2a07-c606360d30b9">Each definition shall be described using the Simple Knowledge Organization System (SKOS) vocabulary of the World Wide Web (W3C) consortium. Other vocabularies may also be used <b>in addition</b> to SKOS.</p>
 
@@ -2092,7 +2113,7 @@ pre.sourcecode .nt {
 
 <details open="open"><figure id="_ae07bde3-7ede-d6eb-0291-85c75eb72856" class="sourcecode" spellcheck="false" translation="no"><pre>@prefix dcterms: &#x3c;http://purl.org/dc/terms/&#x3e; .<br />@prefix owl: &#x3c;http://www.w3.org/2002/07/owl#&#x3e; .<br />@prefix policy: &#x3c;http://www.opengis.net/def/metamodel/ogc-na/&#x3e; .<br />@prefix status: &#x3c;http://www.opengis.net/def/status/&#x3e; .<br />@prefix rdf: &#x3c;http://www.w3.org/1999/02/22-rdf-syntax-ns#&#x3e; .<br />@prefix rdfs: &#x3c;http://www.w3.org/2000/01/rdf-schema#&#x3e; .<br />@prefix skos: &#x3c;http://www.w3.org/2004/02/skos/core#&#x3e; .<br />@prefix xsd: &#x3c;http://www.w3.org/2001/XMLSchema#&#x3e; .<br /><br />&#x3c;http://www.opengis.net/def/serviceType/ogc/wcs/2.0&#x3e;<br />  rdf:type skos:Concept ;<br />  dcterms:created   "2018-03-13"^^xsd:date ;<br />  dcterms:modified  "2018-04-16"^^xsd:date ;<br />  policy:status     status:valid ;<br />  skos:broader &#x3c;http://www.opengis.net/def/serviceType/ogc/wcs&#x3e;;<br />  rdfs:label "OGC Web Coverage Service 2.0"^^xsd:string ;<br />  rdfs:seeAlso &#x3c;http://www.opengis.net/spec/wcs/2.0&#x3e; ;<br />  skos:prefLabel "OGC Web Coverage Service 2.0"@en ;<br />  skos:definition "A Web Coverage Service (WCS) offers multi-dimensional coverage data for access over the Internet" .</pre></figure></details>
 
-</div><div id="_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406"><h2 id="_4a9910f9-948e-486d-842a-ccfeaea80ec7"><a class="anchor" href="#_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406"></a><a class="header" href="#_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406">7.6.  Resolution of the Same Definition to Different Encodings</a></h2>
+</div><div id="_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406"><h2 id="_6af5b36b-c74e-a56a-a543-f255bac29f8b"><a class="anchor" href="#_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406"></a><a class="header" href="#_4bdf5c8e-d59f-07b8-f06f-11df3e8d3406">7.6<span class="fmt-clause-delim">.</span>  Resolution of the Same Definition to Different Encodings</a></h2>
 
 <p id="_5062dfc1-583a-0f2e-07a2-3c9aa6a0e83f">The definition of a resource may be accessed in any number of encodings that are supported by a resolution service or resolver. A resolution service and a client application shall negotiate the encoding format to use through the content negotiation process defined in <a href="http://docs.ogc.org/DRAFTS/19-072.html#rfc7231">IETF RFC 7231</a>. A non-exhaustive list of example encodings relevant to different resources is below:</p>
 
@@ -2103,7 +2124,7 @@ pre.sourcecode .nt {
 <li id="_cc3d9c9e-f9e5-af4c-3b5d-cf328bd8fe7b"><p id="_bc13e4e3-a673-4d12-eaaf-f92974792d95">Simple Knowledge Organization System (SKOS) in Resource Description Framework (RDF): Supports the encoding concepts, glossaries, and thesauri</p>
 </li>
 </ul></div>
-</div><div id="_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23"><h2 id="_3dfb5ce6-08de-4dca-8676-10c9d04c7e36"><a class="anchor" href="#_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23"></a><a class="header" href="#_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23">7.7.  Assigning and Handling Name Aliases</a></h2>
+</div><div id="_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23"><h2 id="_77271c30-1765-c469-d948-a7603be1b54d"><a class="anchor" href="#_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23"></a><a class="header" href="#_4f5c6795-7233-59ed-5ae6-3ac3cbd6dd23">7.7<span class="fmt-clause-delim">.</span>  Assigning and Handling Name Aliases</a></h2>
 
 <p id="_303ab40e-5f4e-1ca6-8af9-60ad04267bcb">Where the URI of a named resource has an alias, the OGC-NA shall entail copies of all the properties for both forms of URI, and create inverse <a href="https://www.w3.org/TR/owl-ref/#sameAs-def">sameAs</a> relationships. For example, upon registering the resource <tt>example-B</tt> as an alias of <tt>example-A</tt>,</p>
 
@@ -2114,10 +2135,10 @@ pre.sourcecode .nt {
 <li id="_ff026e85-aa1f-fdb1-f360-72c04646d987"><p id="_4f5e4968-00a3-d078-e54c-1a60fbe300b4">the statement that <tt>example-A</tt> is sameAs <tt>example-B</tt> shall be declared</p>
 </li>
 </ul></div>
-</div></div><br /><div id="annex_background" class="Section3"><h1 class="Annex" id="_fd34041f-ea5e-4d0e-9abd-c1f468b5e474"><a class="anchor" href="#annex_background"></a><a class="header" href="#annex_background"><b>Annex A</b><br />(informative)<br /><b>Background</b></a></h1><p style="display:none;" class="variant-title-toc">Annex A  Background</p><div id="_3746502c-c629-641f-395b-770661f16f00"><h2 id="_2bc9a9d0-c809-4fd7-95fc-a3244e58834d"><a class="anchor" href="#_3746502c-c629-641f-395b-770661f16f00"></a><a class="header" href="#_3746502c-c629-641f-395b-770661f16f00">A.1.  Introduction</a></h2>
+</div></div><br /><div id="annex_background" class="Section3"><h1 class="Annex" id="_123fa77b-c78c-3210-af9a-acff979208b4"><a class="anchor" href="#annex_background"></a><a class="header" href="#annex_background"><b>Annex A</b><br />(informative)<br /><b>Background</b></a></h1><p style="display:none;" class="variant-title-toc">Annex A  Background</p><div id="_3746502c-c629-641f-395b-770661f16f00"><h2 id="_ff31c8ba-8781-ee31-cff0-b7e2444e18bc"><a class="anchor" href="#_3746502c-c629-641f-395b-770661f16f00"></a><a class="header" href="#_3746502c-c629-641f-395b-770661f16f00">A.1<span class="fmt-clause-delim">.</span>  Introduction</a></h2>
 
 <p id="_7019b9e2-2cf8-b074-e431-b1f37212e7b6">This annex includes useful information from the previous document OGC 07-092r3</p>
-</div><div id="_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f"><h2 id="_2893ab69-2fd0-4cce-ae5d-2c2d5c504fdf"><a class="anchor" href="#_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f"></a><a class="header" href="#_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f">A.2.  URNs for Coordinate Reference Systems</a></h2>
+</div><div id="_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f"><h2 id="_858b16e3-a785-0160-77ef-858cda46d69a"><a class="anchor" href="#_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f"></a><a class="header" href="#_589a5b13-c6e7-bd3f-3e30-7c7f7783d04f">A.2<span class="fmt-clause-delim">.</span>  URNs for Coordinate Reference Systems</a></h2>
 
 <p id="_85499cca-885a-94e7-bb1e-a74d50116033">One frequent use of URNs is referencing the CRS for an OGC Web Service input or output; another use is referencing the CRS for a feature geometry or a bounding box. These URNs are used to identify the referenced CRS, not to transfer a definition of that CRS. Most of this material is also applicable to referencing CRS components and Coordinate Operations and their components, often referred to as objects.</p>
 
@@ -2136,12 +2157,12 @@ pre.sourcecode .nt {
 <p id="_3fe5121e-bdbc-0581-62b5-c1aa0487d500"><b>NOTE 3:</b> Two widely-used forms of URI are URL and URN. We are specifying using URNs as the way of citing CRS-related definitions that are “well-known” but are not adequately electronically available using a URL.</p>
 
 <p id="_bdb4b63b-b9e2-4b85-eab5-be24fd0a536f">Subclause 10.3.2 of the OWS Common specification [OGC 06-121r3] specifies when and how to use URLs to reference a CRS or CRS-related object. Use of URNs is expected to be more common than use of URLs, and specific OWS Implementation Specifications are expected to use many standard URN values.</p>
-</div><div id="_3931b59a-46a6-2149-eca4-cd07115aef7d"><h2 id="_343ce8ac-aaca-4720-816b-f6c6c98cb5f4"><a class="anchor" href="#_3931b59a-46a6-2149-eca4-cd07115aef7d"></a><a class="header" href="#_3931b59a-46a6-2149-eca4-cd07115aef7d">A.3.  URNs and URLs</a></h2>
+</div><div id="_3931b59a-46a6-2149-eca4-cd07115aef7d"><h2 id="_1d2ad376-7bfd-71ce-c9c0-9e5f2483fddb"><a class="anchor" href="#_3931b59a-46a6-2149-eca4-cd07115aef7d"></a><a class="header" href="#_3931b59a-46a6-2149-eca4-cd07115aef7d">A.3<span class="fmt-clause-delim">.</span>  URNs and URLs</a></h2>
 
 <p id="_9d98c81a-f217-79c9-ec11-2df6b0715de8">URNs [IETF RFC 2141] are a kind of URI [IETF RFC 2396], and may be used as the value of references where a URI is required. This is often the case in GML-based encodings (e.g., the standard XML attributes xlink:href, xlink:role, xlink:arcrole, srsName, uom, codeSpace) and in OGC Web Services (OWS) operation requests and responses.</p>
 
 <p id="_2eca34df-863d-4da6-4b5f-8d0f2ab5a8cb">A URN serves as a persistent identifier of a resource or concept. A detailed description of the resource may also be available online, with a resource locator (URL) providing an access point. In general, there is no direct mapping or algorithm to obtain a URL for the resource designated by a URN. URNs are intended to be more persistent than URLs, so that they remain valid even if a resource description is relocated. However, a resolution service or resolver is expected to provide a URL corresponding to a URN.</p>
-</div><div id="_92c11b6f-76f1-a9aa-f422-469fde10f1f1"><h2 id="_4c7a93f5-809f-435d-bd5c-133f43d2af8b"><a class="anchor" href="#_92c11b6f-76f1-a9aa-f422-469fde10f1f1"></a><a class="header" href="#_92c11b6f-76f1-a9aa-f422-469fde10f1f1">A.4.  URN and schema component designators</a></h2>
+</div><div id="_92c11b6f-76f1-a9aa-f422-469fde10f1f1"><h2 id="_6cd8f8f6-8e41-24ab-3c2b-a845c0fa6483"><a class="anchor" href="#_92c11b6f-76f1-a9aa-f422-469fde10f1f1"></a><a class="header" href="#_92c11b6f-76f1-a9aa-f422-469fde10f1f1">A.4<span class="fmt-clause-delim">.</span>  URN and schema component designators</a></h2>
 
 <p id="_d0db071d-5a0f-61c5-7ebd-cd002d0362d7">In a few places in OWS interfaces, an identifier for an XML component is required. In these cases, it is important that the identifier reference the actual schema definition, which may then be used as the template for an OWS request or response.</p>
 
@@ -2152,8 +2173,8 @@ pre.sourcecode .nt {
 <p id="_685bd880-01f5-a354-54ef-7d78c8194ad4">In OWS interfaces, XML components are generally identified using a QName.</p>
 
 <p id="_26910d27-af63-1343-c7fe-ad88855827b0">While there is some overlap of the meaning of schema component designators with the OGC URN scheme used for dataTypes and featureTypes, it should be understood that a URN identifies the concept, and not just its XML and XML Schema implementation. Of course, the concepts denoted by identifiers from the featureType branch generally have XML Schema implementations, so direct mappings are implied. Note that the mapping may be one-to-many, for example to manage versioning of the XML schema implementation independent of versioning of the concept.</p>
-</div></div><br /><div id="_0714178c-dde6-07a8-ca8e-c73952e03b3a" class="Section3"><h1 class="Annex" id="_81eae903-4b45-4eb7-bcf5-e08d088fe285"><a class="anchor" href="#_0714178c-dde6-07a8-ca8e-c73952e03b3a"></a><a class="header" href="#_0714178c-dde6-07a8-ca8e-c73952e03b3a"><b>Annex B</b><br />(informative)<br /><b>Revision History</b></a></h1><p style="display:none;" class="variant-title-toc">Annex B  Revision History</p><table id="_2260ced5-7a46-e72d-fb01-f45ff7d36e10" class="MsoISOTable" style="border-width:1px;border-spacing:0;width:90%;"><caption>Table B.1</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Date</th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Release</th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Editor</th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Primary clauses modified</th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Description</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">2008-12-04</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">0.1</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">N/A</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Initial draft document</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2008-12-11</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">0.1</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Arliss Whiteside</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Cover, i, ii, iii, 2, 3, 5, A</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Corrected format, inserted comments, and extended</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2009-04-01</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">0.1</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">all</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Minor tweaks and corrections for consistency with the other OGC-NA documents.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2009-05-15</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">0.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">David Burggraf</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">all</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Moved all references to parameterized and compound name form of URN definitions with the intention of specifying these forms in the separate documents OGC 09-054 and OGC 09-055, respectively.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2009-05-21</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">0.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2, 3</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Additional normative references; Replace EBNF with ABNF</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2010-01-31</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.1.0</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">all</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">ABNF revised to match RFC 3986; http URI syntax made explicit</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2010-02-28</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.1.1</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">3.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Specific token “0” to be used for un-versioned http URIs.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2010-03-31</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.1.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">3.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Amend ABNF to allow an unlimited set of fields separated by either : or / .</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2018-05-16</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Gobe Hobona</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">all</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Conversion to asciidoctor asciidoc. Updated URL of def-type list. Added the Description section and SKOS example.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2021-06-25</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.3</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Gobe Hobona</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">6.3</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Added clause on Shortened Names of CRS’s. Fixes <a href="https://github.com/opengeospatial/NamingAuthority/issues/92">Issue 92</a>.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2022-02-16</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.3</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Gobe Hobona</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">6.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Changed statement about version number to “version” or “versionURN” is an optional field. Fixes <a href="https://github.com/opengeospatial/NamingAuthority/issues/143">Issue 143</a>.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">2022-02-16</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">1.3</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">Gobe Hobona</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">all</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">Conversion to metanorma asciidoc.</td></tr></tbody></table></div><br /><div><h1 class="Section3" id="_432318f7-6920-4b5f-a1a3-5450f21fd8a9">Bibliography</h1>
-<p id="OGC_09-046r6" class="Biblio">[1]  Gobe Hobona, Simon Cox, Open Geospatial Consortium: OGC 09-046r6, <i>OGC Naming Authority — Procedures</i>. Open Geospatial Consortium (2021). <a href="http://www.opengis.net/doc/POL/OGC-NA/1.3">http://www.opengis.net/doc/POL/OGC-NA/1.3</a>.</p><p id="rfc2141" class="Biblio">[2]  Moats R, Internet Engineering Task Force: IETF RFC 2141, <i>URN Syntax</i>. RFC Publisher (1997). <a href="https://www.rfc-editor.org/info/rfc2141">https://www.rfc-editor.org/info/rfc2141</a>.</p><p id="rfc2616" class="Biblio">[3]  Fielding R, Gettys J, Mogul J, Frystyk H, Masinter L, Leach P, Berners-Lee T, Internet Engineering Task Force: IETF RFC 2616, <i>Hypertext Transfer Protocol — HTTP/1.1</i>. RFC Publisher (1999). <a href="https://www.rfc-editor.org/info/rfc2616">https://www.rfc-editor.org/info/rfc2616</a>.</p><p id="rfc3986" class="Biblio">[4]  Berners-Lee T, Fielding R, Masinter L: IETF RFC 3986, <i>Uniform Resource Identifier (URI): Generic Syntax</i>. RFC Publisher (2005). <a href="https://www.rfc-editor.org/info/rfc3986">https://www.rfc-editor.org/info/rfc3986</a>.</p><p id="rfc4395" class="Biblio">[5]  Hansen T, Hardie T, Masinter L: IETF RFC 4395, <i>Guidelines and Registration Procedures for New URI Schemes</i>. RFC Publisher (2006). <a href="https://www.rfc-editor.org/info/rfc4395">https://www.rfc-editor.org/info/rfc4395</a>.</p><p id="rfc5141" class="Biblio">[6]  Goodwin J, Apel H: IETF RFC 5141, <i>A Uniform Resource Name (URN) Namespace for the International Organization for Standardization (ISO)</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5141">https://www.rfc-editor.org/info/rfc5141</a>.</p><p id="rfc5165" class="Biblio">[7]  Reed C: IETF RFC 5165, <i>A Uniform Resource Name (URN) Namespace for the Open Geospatial Consortium (OGC)</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5165">https://www.rfc-editor.org/info/rfc5165</a>.</p><p id="rfc5234" class="Biblio">[8]  Overell P: IETF RFC 5234, <i>Augmented BNF for Syntax Specifications: ABNF</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5234">https://www.rfc-editor.org/info/rfc5234</a>.</p><p id="ISO1087_1" class="Biblio">[9]  International Organization for Standardization (committee): ISO 1087-1:2000, <i>Terminology work — Vocabulary — Part 1: Theory and application</i>. International Organization for Standardization, Geneva (2000). <a href="https://www.iso.org/standard/20057.html">https://www.iso.org/standard/20057.html</a>.</p><p id="OGC_14-065" class="Biblio">[10]  OGC 05-020r25, Technical Committee Policies and Procedures, <a href="http://docs.opengeospatial.org/pol/05-020r25/05-020r25.html">http://docs.opengeospatial.org/pol/05-020r25/05-020r25.html</a> (2017)</p><p id="W3C_CURIEs" class="Biblio">[11]  W3C: W3C curie, <i>CURIE Syntax 1.0</i>. World Wide Web Consortium <a href="https://www.w3.org/TR/curie/">https://www.w3.org/TR/curie/</a>.</p><p id="W3C_SKOS" class="Biblio">[12]  W3C: W3C skos-reference, <i>SKOS Simple Knowledge Organization System Reference</i>. World Wide Web Consortium <a href="https://www.w3.org/TR/skos-reference/">https://www.w3.org/TR/skos-reference/</a>.</p><p id="OGCDEF" class="Biblio">[13]  OGC Definitions Server, Available at <a href="http://www.opengis.net/def">http://www.opengis.net/def</a>.</p>
+</div></div><br /><div id="_0714178c-dde6-07a8-ca8e-c73952e03b3a" class="Section3"><h1 class="Annex" id="_9d676c84-507b-182c-1b5b-c993b87c50b4"><a class="anchor" href="#_0714178c-dde6-07a8-ca8e-c73952e03b3a"></a><a class="header" href="#_0714178c-dde6-07a8-ca8e-c73952e03b3a"><b>Annex B</b><br />(informative)<br /><b>Revision History</b></a></h1><p style="display:none;" class="variant-title-toc">Annex B  Revision History</p><table id="_2260ced5-7a46-e72d-fb01-f45ff7d36e10" class="MsoISOTable" style="border-width:1px;border-spacing:0;width:90%;"><caption>Table B.1</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Date</th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Release</th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Editor</th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Primary clauses modified</th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Description</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">2008-12-04</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">0.1</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">N/A</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Initial draft document</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2008-12-11</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">0.1</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Arliss Whiteside</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Cover, i, ii, iii, 2, 3, 5, A</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Corrected format, inserted comments, and extended</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2009-04-01</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">0.1</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">all</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Minor tweaks and corrections for consistency with the other OGC-NA documents.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2009-05-15</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">0.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">David Burggraf</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">all</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Moved all references to parameterized and compound name form of URN definitions with the intention of specifying these forms in the separate documents OGC 09-054 and OGC 09-055, respectively.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2009-05-21</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">0.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2, 3</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Additional normative references; Replace EBNF with ABNF</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2010-01-31</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.1.0</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">all</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">ABNF revised to match RFC 3986; http URI syntax made explicit</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2010-02-28</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.1.1</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">3.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Specific token “0” to be used for un-versioned http URIs.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2010-03-31</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.1.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Simon Cox</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">3.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Amend ABNF to allow an unlimited set of fields separated by either : or / .</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2018-05-16</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Gobe Hobona</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">all</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Conversion to asciidoctor asciidoc. Updated URL of def-type list. Added the Description section and SKOS example.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2021-06-25</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.3</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Gobe Hobona</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">6.3</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Added clause on Shortened Names of CRS’s. Fixes <a href="https://github.com/opengeospatial/NamingAuthority/issues/92">Issue 92</a>.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">2022-02-16</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">1.3</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Gobe Hobona</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">6.2</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">Changed statement about version number to “version” or “versionURN” is an optional field. Fixes <a href="https://github.com/opengeospatial/NamingAuthority/issues/143">Issue 143</a>.</td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">2022-02-16</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">1.3</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">Gobe Hobona</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">all</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">Conversion to metanorma asciidoc.</td></tr></tbody></table></div><br /><div><h1 class="Section3" id="_2039c83c-e41e-d121-bd47-8dfaa6ebfb07">Bibliography</h1>
+<p id="OGC_14-065" class="Biblio">[1]  Carl Reed, Open Geospatial Consortium (OGC): OGC 05-020r25, <i>Technical Committee Policies and Procedures</i>. Open Geospatial Consortium (2017). <a href="http://www.opengis.net/doc/tcpnp/25.0">http://www.opengis.net/doc/tcpnp/25.0</a>.</p><p id="OGC_09-046r6" class="Biblio">[2]  Gobe Hobona, Simon Cox, Open Geospatial Consortium (OGC): OGC 09-046r6, <i>OGC Naming Authority — Procedures</i>. Open Geospatial Consortium (2021). <a href="http://www.opengis.net/doc/POL/OGC-NA/1.3">http://www.opengis.net/doc/POL/OGC-NA/1.3</a>.</p><p id="rfc2141" class="Biblio">[3]  R. Moats, Internet Engineering Task Force (IETF): IETF RFC 2141 (PROPOSED STANDARD), <i>URN Syntax</i>. RFC Publisher (1997). <a href="https://www.rfc-editor.org/info/rfc2141">https://www.rfc-editor.org/info/rfc2141</a>.</p><p id="rfc2616" class="Biblio">[4]  R. Fielding, J. Gettys, J. Mogul, H. Frystyk, L. Masinter, P. Leach, T. Berners-Lee, Internet Engineering Task Force (IETF): IETF RFC 2616 (DRAFT STANDARD), <i>Hypertext Transfer Protocol — HTTP/1.1</i>. RFC Publisher (1999). <a href="https://www.rfc-editor.org/info/rfc2616">https://www.rfc-editor.org/info/rfc2616</a>.</p><p id="rfc3986" class="Biblio">[5]  T. Berners-Lee, R. Fielding, L. Masinter: IETF RFC 3986 (INTERNET STANDARD), <i>Uniform Resource Identifier (URI): Generic Syntax</i>. RFC Publisher (2005). <a href="https://www.rfc-editor.org/info/rfc3986">https://www.rfc-editor.org/info/rfc3986</a>.</p><p id="rfc4395" class="Biblio">[6]  T. Hansen, T. Hardie, L. Masinter: IETF RFC 4395 (BEST CURRENT PRACTICE), <i>Guidelines and Registration Procedures for New URI Schemes</i>. RFC Publisher (2006). <a href="https://www.rfc-editor.org/info/rfc4395">https://www.rfc-editor.org/info/rfc4395</a>.</p><p id="rfc5141" class="Biblio">[7]  J. Goodwin, H. Apel: IETF RFC 5141 (INFORMATIONAL), <i>A Uniform Resource Name (URN) Namespace for the International Organization for Standardization (ISO)</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5141">https://www.rfc-editor.org/info/rfc5141</a>.</p><p id="rfc5165" class="Biblio">[8]  C. Reed: IETF RFC 5165 (INFORMATIONAL), <i>A Uniform Resource Name (URN) Namespace for the Open Geospatial Consortium (OGC)</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5165">https://www.rfc-editor.org/info/rfc5165</a>.</p><p id="rfc5234" class="Biblio">[9]  P. Overell: IETF RFC 5234 (INTERNET STANDARD), <i>Augmented BNF for Syntax Specifications: ABNF</i>. RFC Publisher (2008). <a href="https://www.rfc-editor.org/info/rfc5234">https://www.rfc-editor.org/info/rfc5234</a>.</p><p id="ISO1087_1" class="Biblio">[10]  International Organization for Standardization (ISO): ISO 1087-1:2000, <i>Terminology work — Vocabulary — Part 1: Theory and application</i>. International Organization for Standardization, Geneva (2000). <a href="https://www.iso.org/standard/20057.html">https://www.iso.org/standard/20057.html</a>.</p><p id="W3C_CURIEs" class="Biblio">[11]  W3C: CURIE Syntax 1.0, <a href="https://www.w3.org/TR/curie">https://www.w3.org/TR/curie</a> (2010)</p><p id="W3C_SKOS" class="Biblio">[12]  W3C: SKOS Simple Knowledge Organization System, <a href="https://www.w3.org/TR/skos-reference">https://www.w3.org/TR/skos-reference</a> (2009)</p><p id="OGCDEF" class="Biblio">[13]  OGC Definitions Server, Available at <a href="http://www.opengis.net/def">http://www.opengis.net/def</a>.</p>
 
 
 
